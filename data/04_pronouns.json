@@ -1,0 +1,69 @@
+[
+  {
+    "id": "pronouns",
+    "title": "4과목: 대명사와 한정사 - 이것/저것/내 것/몇 개",
+    "explanation": "<div class=\"explanation-block\">\n    <p>대명사와 한정사는 회화에서 말을 짧고 정확하게 만들어줍니다. 여행 중에는 메뉴판을 가리키며 <strong>this</strong>, 자리나 짐을 확인하며 <strong>mine/yours</strong>, 수량을 말하며 <strong>some/any/a few</strong>를 계속 씁니다.</p>\n\n    <h3>1. This / That / These / Those: 손가락으로 가리키는 영어</h3>\n    <p><strong>언제 쓰나:</strong> 메뉴, 옷, 기념품, 사진, 서류를 가리킬 때 씁니다. 가까운 것은 this/these, 먼 것은 that/those입니다.</p>\n    <div class=\"example-box\">\n      <p><strong>I'll have this, please.</strong> 이걸로 할게요.<br>\n      <strong>How much are these?</strong> 이것들은 얼마인가요?<br>\n      <strong>Can I see that one?</strong> 저것 좀 볼 수 있을까요?</p>\n      <p><strong>주의:</strong> 하나면 this/that, 여러 개면 these/those입니다. <strong>these one</strong>은 틀리고 <strong>this one</strong> 또는 <strong>these</strong>라고 합니다.</p>\n    </div>\n\n    <h3>2. 전화와 소개에서 this/that</h3>\n    <p><strong>언제 쓰나:</strong> 전화에서는 자신을 밝힐 때 <strong>This is...</strong>, 상대 확인은 <strong>Is this/that...?</strong>를 씁니다.</p>\n    <div class=\"example-box\">\n      <p><strong>Hello, this is Minji Kim.</strong> 여보세요, 김민지입니다.<br>\n      <strong>Is this the front desk?</strong> 프런트 데스크 맞나요?<br>\n      <strong>This is my colleague, Daniel.</strong> 이쪽은 제 동료 Daniel입니다.</p>\n      <p><strong>비즈니스 팁:</strong> 전화에서 <strong>I am Minji</strong>보다 <strong>This is Minji</strong>가 훨씬 자연스럽습니다.</p>\n    </div>\n\n    <h3>3. my vs mine: 내 + 명사 / 내 것</h3>\n    <p><strong>my</strong> 뒤에는 명사가 와야 하고, <strong>mine</strong>은 그 자체로 '내 것'입니다.</p>\n    <div class=\"example-box\">\n      <p><strong>This is my seat.</strong> 이건 제 자리입니다.<br>\n      <strong>This seat is mine.</strong> 이 자리는 제 것입니다.<br>\n      <strong>Is that suitcase yours?</strong> 저 캐리어 당신 건가요?</p>\n      <p><strong>주의:</strong> <strong>This is mine seat</strong>라고 하지 않습니다. <strong>my seat</strong> 또는 <strong>mine</strong> 중 하나를 선택하세요.</p>\n    </div>\n\n    <h3>4. myself/yourself: 혼자서, 직접, 마음껏</h3>\n    <p><strong>언제 쓰나:</strong> 직접 했다고 강조하거나, 뷔페/초대 상황에서 마음껏 하라고 말할 때 씁니다.</p>\n    <div class=\"example-box\">\n      <p><strong>I booked it myself.</strong> 제가 직접 예약했습니다.<br>\n      <strong>I traveled by myself.</strong> 혼자 여행했습니다.<br>\n      <strong>Please help yourself.</strong> 마음껏 드세요/편하게 이용하세요.</p>\n      <p><strong>주의:</strong> <strong>by myself</strong>는 혼자서, <strong>myself</strong>만 쓰면 직접/스스로의 강조입니다.</p>\n    </div>\n\n    <h3>5. both/either/neither: 둘 중 선택</h3>\n    <p><strong>both</strong>는 둘 다, <strong>either</strong>는 둘 중 아무거나 하나, <strong>neither</strong>는 둘 다 아님입니다.</p>\n    <div class=\"example-box\">\n      <p><strong>I'll take both.</strong> 둘 다 살게요.<br>\n      <strong>Either time works for me.</strong> 두 시간 중 아무 때나 괜찮습니다.<br>\n      <strong>Neither option works for me.</strong> 두 옵션 다 저에게 맞지 않습니다.</p>\n      <p><strong>비즈니스 팁:</strong> 일정 조율에서는 <strong>Either time works for me</strong>가 아주 유용합니다.</p>\n    </div>\n\n    <h3>6. many/much/a lot of/a few/a little</h3>\n    <p><strong>many</strong>는 셀 수 있는 것, <strong>much</strong>는 셀 수 없는 것, <strong>a lot of</strong>는 둘 다 가능합니다.</p>\n    <div class=\"example-box\">\n      <p><strong>How many bags do you have?</strong> 가방이 몇 개이신가요?<br>\n      <strong>How much time do we have?</strong> 시간이 얼마나 있나요?<br>\n      <strong>There are a lot of people here.</strong> 여기에 사람이 많습니다.<br>\n      <strong>I have a few questions.</strong> 질문이 몇 가지 있습니다.<br>\n      <strong>I have a little time before the meeting.</strong> 회의 전에 시간이 조금 있습니다.</p>\n      <p><strong>주의:</strong> <strong>few/little</strong>은 '거의 없는' 부정 느낌이고, <strong>a few/a little</strong>은 '조금 있는' 긍정 느낌입니다.</p>\n    </div>\n</div>",
+    "quiz": [
+      {
+        "question": "1. (메뉴판을 가리키며) 이걸로 할게요.\nI'll have _______ please.",
+        "options": ["this", "these", "those"],
+        "answer": 0,
+        "explanation": "가까이 있는 하나를 가리킬 때는 this를 씁니다."
+      },
+      {
+        "question": "2. (매대 위 여러 물건) 이것들은 얼마인가요?\nHow much are _______?",
+        "options": ["this", "that", "these"],
+        "answer": 2,
+        "explanation": "가까이 있는 여러 개는 these입니다."
+      },
+      {
+        "question": "3. (전화) 여보세요, 김민지입니다.\nHello, _______ is Minji Kim.",
+        "options": ["I", "this", "that"],
+        "answer": 1,
+        "explanation": "전화에서 자신을 밝힐 때는 This is 이름이 자연스럽습니다."
+      },
+      {
+        "question": "4. (기차에서) 이 자리는 제 것입니다.\nThis seat is _______.",
+        "options": ["my", "mine", "me"],
+        "answer": 1,
+        "explanation": "mine은 '내 것'이라는 소유대명사라 뒤에 명사가 필요 없습니다."
+      },
+      {
+        "question": "5. (짐 확인) 저 캐리어 당신 건가요?\nIs that suitcase _______?",
+        "options": ["your", "you", "yours"],
+        "answer": 2,
+        "explanation": "당신의 것이라는 뜻은 yours입니다. your 뒤에는 명사가 와야 합니다."
+      },
+      {
+        "question": "6. (직접 예약) 제가 직접 예약했습니다.\nI booked it _______.",
+        "options": ["myself", "mine", "me"],
+        "answer": 0,
+        "explanation": "직접 했다고 강조할 때는 myself를 씁니다."
+      },
+      {
+        "question": "7. (일정 조율) 두 시간 중 아무 때나 괜찮습니다.\n_______ time works for me.",
+        "options": ["Both", "Either", "Neither"],
+        "answer": 1,
+        "explanation": "두 선택지 중 어느 하나든 괜찮다는 뜻은 Either time works for me입니다."
+      },
+      {
+        "question": "8. (체크인) 가방이 몇 개이신가요?\nHow _______ bags do you have?",
+        "options": ["much", "many", "a lot"],
+        "answer": 1,
+        "explanation": "bags는 셀 수 있는 복수 명사이므로 how many를 씁니다."
+      },
+      {
+        "question": "9. (회의 전) 질문이 몇 가지 있습니다.\nI have _______ questions.",
+        "options": ["a few", "a little", "much"],
+        "answer": 0,
+        "explanation": "questions는 셀 수 있으므로 a few questions가 자연스럽습니다."
+      },
+      {
+        "question": "10. (회의 전) 시간이 조금 있습니다.\nI have _______ time before the meeting.",
+        "options": ["a few", "a little", "many"],
+        "answer": 1,
+        "explanation": "time은 셀 수 없는 명사이므로 a little time을 씁니다."
+      }
+    ]
+  }
+]

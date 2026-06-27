@@ -1,0 +1,69 @@
+[
+  {
+    "id": "adjectives",
+    "title": "5과목: 형용사와 부사 - 느낌, 비교, 정도 말하기",
+    "explanation": "<div class=\"explanation-block\">\n    <p>형용사와 부사는 여행 만족도, 불편함, 가격 비교, 추천 요청을 말할 때 필수입니다. 특히 <strong>bored/boring</strong>, <strong>good/well</strong>, <strong>too/enough</strong>는 실제 회화에서 자주 틀립니다.</p>\n\n    <h3>1. -ed vs -ing: 내가 느끼는가, 상대가 유발하는가</h3>\n    <p><strong>-ed</strong>는 사람이 느끼는 감정, <strong>-ing</strong>는 그런 감정을 유발하는 대상입니다.</p>\n    <div class=\"example-box\">\n      <p><strong>I'm tired after the flight.</strong> 비행 후 피곤합니다.<br>\n      <strong>The flight was tiring.</strong> 그 비행은 피곤하게 만드는 비행이었습니다.<br>\n      <strong>I'm interested in the tour.</strong> 그 투어에 관심이 있습니다.<br>\n      <strong>The tour sounds interesting.</strong> 그 투어는 흥미롭게 들립니다.</p>\n      <p><strong>주의:</strong> <strong>I'm boring</strong>은 '나는 남을 지루하게 하는 사람'처럼 들립니다. 내가 지루하면 <strong>I'm bored</strong>입니다.</p>\n    </div>\n\n    <h3>2. good vs well: 상태인가, 행동 방식인가</h3>\n    <p><strong>good</strong>은 명사/상태를 설명하고, <strong>well</strong>은 동작을 어떻게 하는지 설명합니다.</p>\n    <div class=\"example-box\">\n      <p><strong>The food is good.</strong> 음식이 좋습니다/맛있습니다.<br>\n      <strong>You speak English well.</strong> 영어를 잘하시네요.<br>\n      <strong>I don't feel well.</strong> 몸이 좋지 않습니다.</p>\n      <p><strong>주의:</strong> 칭찬할 때 <strong>You speak English good</strong>가 아니라 <strong>well</strong>입니다.</p>\n    </div>\n\n    <h3>3. 비교급: 더 싼 것, 더 가까운 것, 더 좋은 옵션</h3>\n    <p><strong>언제 쓰나:</strong> 쇼핑, 호텔 비교, 길 찾기, 일정 조율에서 계속 씁니다.</p>\n    <div class=\"example-box\">\n      <p><strong>Do you have a cheaper one?</strong> 더 싼 거 있나요?<br>\n      <strong>Is there a closer station?</strong> 더 가까운 역이 있나요?<br>\n      <strong>This option is better for a short trip.</strong> 이 옵션이 짧은 여행에는 더 좋습니다.</p>\n      <p><strong>주의:</strong> 비교급 강조는 <strong>much/a lot/far</strong>를 씁니다. <strong>very cheaper</strong>는 틀리고 <strong>much cheaper</strong>가 맞습니다.</p>\n    </div>\n\n    <h3>4. 최상급: 가장 인기 있는 것 묻기</h3>\n    <p><strong>언제 쓰나:</strong> 추천 받을 때, 메뉴 고를 때, 가장 빠른/가까운/좋은 선택을 물을 때 씁니다.</p>\n    <div class=\"example-box\">\n      <p><strong>What is the most popular dish here?</strong> 여기서 가장 인기 있는 메뉴가 뭔가요?<br>\n      <strong>What's the fastest way to get downtown?</strong> 시내로 가는 가장 빠른 방법이 뭔가요?<br>\n      <strong>This is the best coffee I've had in Seattle.</strong> 시애틀에서 마신 커피 중 최고입니다.</p>\n    </div>\n\n    <h3>5. too vs enough: 너무 지나친가, 충분한가</h3>\n    <p><strong>too</strong>는 지나쳐서 문제, <strong>enough</strong>는 기준을 충족한다는 뜻입니다.</p>\n    <div class=\"example-box\">\n      <p><strong>This room is too noisy.</strong> 이 방은 너무 시끄럽습니다.<br>\n      <strong>The soup is too salty.</strong> 수프가 너무 짭니다.<br>\n      <strong>Is this bag big enough?</strong> 이 가방이 충분히 큰가요?<br>\n      <strong>We don't have enough time.</strong> 시간이 충분하지 않습니다.</p>\n      <p><strong>주의:</strong> 형용사와 함께 쓸 때 enough는 뒤에 옵니다. <strong>big enough</strong>, <strong>quiet enough</strong>.</p>\n    </div>\n\n    <h3>6. so vs such: 감탄하기</h3>\n    <p><strong>so + 형용사</strong>, <strong>such a + 형용사 + 명사</strong>입니다.</p>\n    <div class=\"example-box\">\n      <p><strong>It's so crowded.</strong> 정말 붐비네요.<br>\n      <strong>It's such a beautiful city.</strong> 정말 아름다운 도시네요.<br>\n      <strong>That was such a helpful meeting.</strong> 정말 도움이 되는 회의였습니다.</p>\n    </div>\n</div>",
+    "quiz": [
+      {
+        "question": "1. (긴 비행 후) 비행 후 피곤합니다.\nI'm _______ after the flight.",
+        "options": ["tiring", "tired", "tire"],
+        "answer": 1,
+        "explanation": "사람이 피곤함을 느낄 때는 -ed 형태 tired를 씁니다."
+      },
+      {
+        "question": "2. (투어 설명을 듣고) 그 투어는 흥미롭게 들립니다.\nThe tour sounds _______.",
+        "options": ["interesting", "interested", "interest"],
+        "answer": 0,
+        "explanation": "투어가 흥미를 유발하는 것이므로 -ing 형태 interesting을 씁니다."
+      },
+      {
+        "question": "3. (칭찬) 영어를 잘하시네요.\nYou speak English _______.",
+        "options": ["good", "well", "nice"],
+        "answer": 1,
+        "explanation": "speak라는 동작을 꾸미므로 부사 well이 필요합니다."
+      },
+      {
+        "question": "4. (쇼핑) 더 싼 거 있나요?\nDo you have a _______ one?",
+        "options": ["cheap", "cheaper", "more cheap"],
+        "answer": 1,
+        "explanation": "cheap의 비교급은 cheaper입니다."
+      },
+      {
+        "question": "5. (호텔 비교) 이 호텔이 훨씬 더 비싸네요.\nThis hotel is _______ more expensive.",
+        "options": ["very", "much", "many"],
+        "answer": 1,
+        "explanation": "비교급을 강조할 때는 much/a lot/far를 씁니다."
+      },
+      {
+        "question": "6. (식당 추천) 가장 인기 있는 메뉴가 뭔가요?\nWhat is _______ popular dish here?",
+        "options": ["the most", "more", "most"],
+        "answer": 0,
+        "explanation": "최상급은 the most popular처럼 the가 필요합니다."
+      },
+      {
+        "question": "7. (방 불만) 이 방은 너무 시끄럽습니다.\nThis room is _______ noisy.",
+        "options": ["enough", "too", "many"],
+        "answer": 1,
+        "explanation": "지나쳐서 문제라는 뜻은 too를 씁니다."
+      },
+      {
+        "question": "8. (가방 크기) 이 가방이 충분히 큰가요?\nIs this bag _______?",
+        "options": ["enough big", "big enough", "too big"],
+        "answer": 1,
+        "explanation": "형용사와 함께 쓸 때 enough는 형용사 뒤에 옵니다."
+      },
+      {
+        "question": "9. (도시 감탄) 정말 아름다운 도시네요.\nIt's _______ beautiful city.",
+        "options": ["so", "such a", "very a"],
+        "answer": 1,
+        "explanation": "명사 city가 있으므로 such a beautiful city가 맞습니다."
+      },
+      {
+        "question": "10. (교통) 시내로 가는 가장 빠른 방법이 뭔가요?\nWhat's _______ way to get downtown?",
+        "options": ["the fastest", "faster", "the most fast"],
+        "answer": 0,
+        "explanation": "fast의 최상급은 the fastest입니다."
+      }
+    ]
+  }
+]

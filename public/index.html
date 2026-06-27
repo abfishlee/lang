@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>미국 여행 & 비즈니스 영어 훈련소</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <nav class="sidebar glass-effect">
+            <h2>English Travel Lab</h2>
+            <div class="sidebar-summary">
+                <span id="completed-count">0</span>/<span id="total-count">0</span> 완료
+            </div>
+            <div class="sidebar-actions">
+                <button id="show-all" class="chip active" type="button">전체</button>
+                <button id="show-review" class="chip" type="button">복습</button>
+                <button id="reset-progress" class="chip danger" type="button">초기화</button>
+            </div>
+            <ul id="topic-list">
+                <!-- Topics injected via JS -->
+            </ul>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="glass-effect top-header">
+                <h1 id="topic-title">미국 여행 & 가벼운 비즈니스 영어</h1>
+                <p>오늘 배울 과목을 선택해 주세요.</p>
+                <div class="progress-wrap" aria-label="학습 진행률">
+                    <div id="progress-bar" class="progress-bar"></div>
+                </div>
+            </header>
+
+            <div class="content-area">
+                <section id="dashboard-section" class="section dashboard">
+                    <div class="metric">
+                        <strong id="dashboard-completed">0</strong>
+                        <span>완료 과목</span>
+                    </div>
+                    <div class="metric">
+                        <strong id="dashboard-average">0%</strong>
+                        <span>평균 점수</span>
+                    </div>
+                    <div class="metric">
+                        <strong id="dashboard-review">0</strong>
+                        <span>복습 필요</span>
+                    </div>
+                    <div class="metric">
+                        <strong id="dashboard-mistakes">0</strong>
+                        <span>오답노트</span>
+                    </div>
+                </section>
+
+                <section id="learning-report-section" class="glass-effect section learning-report-section">
+                    <div class="section-heading">
+                        <div>
+                            <h3>학습 리포트</h3>
+                            <p id="learning-report-summary">퀴즈를 풀면 약한 과목과 단계가 자동으로 정리됩니다.</p>
+                        </div>
+                    </div>
+                    <div id="learning-report-content" class="learning-report-grid"></div>
+                </section>
+
+                <section id="daily-section" class="glass-effect section daily-section">
+                    <div class="section-heading">
+                        <div>
+                            <h3>오늘의 학습 루틴</h3>
+                            <p id="daily-subtitle">신규 학습, 복습, 말하기를 한 번에 끝냅니다.</p>
+                        </div>
+                        <button id="refresh-routine" class="icon-btn" type="button" title="오늘 루틴 새로 고르기" aria-label="오늘 루틴 새로 고르기">↻</button>
+                    </div>
+                    <div class="routine-grid">
+                        <article class="routine-card">
+                            <span>신규</span>
+                            <strong id="routine-new-title">준비 중</strong>
+                            <p id="routine-new-status">아직 고를 과목을 불러오는 중입니다.</p>
+                            <button id="start-new-lesson" class="btn compact" type="button">시작</button>
+                        </article>
+                        <article class="routine-card">
+                            <span>복습</span>
+                            <strong id="routine-review-title">준비 중</strong>
+                            <p id="routine-review-status">오답이나 미완료 과목을 우선 추천합니다.</p>
+                            <button id="start-review-lesson" class="btn compact secondary" type="button">복습</button>
+                        </article>
+                        <article class="routine-card">
+                            <span>말하기</span>
+                            <strong>오늘의 10문장</strong>
+                            <p id="routine-speaking-status">한국어를 보고 영어로 말한 뒤 문장을 확인합니다.</p>
+                            <button id="start-speaking" class="btn compact secondary" type="button">훈련</button>
+                        </article>
+                    </div>
+                </section>
+
+                <section id="mistakes-section" class="glass-effect section mistakes-section">
+                    <div class="section-heading">
+                        <div>
+                            <h3>오답노트</h3>
+                            <p id="mistakes-summary">채점 후 틀린 문제가 자동으로 쌓입니다.</p>
+                        </div>
+                        <div class="mistake-actions">
+                            <button id="start-mistake-quiz" class="chip active" type="button">오답 퀴즈</button>
+                            <button id="review-mistakes" class="chip" type="button">오답만 보기</button>
+                            <button id="clear-mistakes" class="chip danger" type="button">비우기</button>
+                        </div>
+                    </div>
+                    <div id="mistakes-list" class="mistakes-list"></div>
+                </section>
+
+                <section id="mistake-quiz-section" class="glass-effect section mistake-quiz-section hidden">
+                    <div class="section-heading">
+                        <div>
+                            <h3>오답 복습 퀴즈</h3>
+                            <p id="mistake-quiz-summary">오답노트에서 미해결 문제만 다시 풉니다.</p>
+                        </div>
+                        <button id="close-mistake-quiz" class="chip" type="button">닫기</button>
+                    </div>
+                    <div id="mistake-quiz-content"></div>
+                    <div class="quiz-actions">
+                        <button id="submit-mistake-quiz" class="btn" type="button">오답 퀴즈 채점</button>
+                    </div>
+                    <div id="mistake-quiz-results"></div>
+                </section>
+
+                <section id="speaking-section" class="glass-effect section speaking-section hidden">
+                    <div class="section-heading">
+                        <div>
+                            <h3>오늘의 10문장</h3>
+                            <p id="speaking-progress">문장 1/10</p>
+                        </div>
+                        <button id="finish-speaking" class="chip" type="button">완료</button>
+                    </div>
+                    <div class="speaking-card">
+                        <span id="speaking-source">Travel English</span>
+                        <p id="speaking-ko">한국어 문장을 불러오는 중입니다.</p>
+                        <p id="speaking-en" class="hidden-answer hidden">English sentence</p>
+                    </div>
+                    <div class="speaking-actions">
+                        <button id="prev-sentence" class="btn secondary" type="button">이전</button>
+                        <button id="toggle-answer" class="btn" type="button">영어 보기</button>
+                        <button id="mark-spoken" class="btn secondary" type="button">말했음</button>
+                        <button id="next-sentence" class="btn secondary" type="button">다음</button>
+                    </div>
+                </section>
+
+                <div id="explanation-section" class="glass-effect section hidden">
+                    <h3>개념 정리</h3>
+                    <div id="explanation-content"></div>
+                </div>
+
+                <div id="quiz-section" class="glass-effect section hidden">
+                    <h3>실전 퀴즈</h3>
+                    <div id="quiz-content"></div>
+                    <div class="quiz-actions">
+                        <button id="submit-quiz" class="btn hidden" type="button">채점하기</button>
+                        <button id="retry-missed" class="btn secondary hidden" type="button">틀린 문제만 다시 풀기</button>
+                    </div>
+                    <div id="quiz-results"></div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js?v=15"></script>
+</body>
+</html>

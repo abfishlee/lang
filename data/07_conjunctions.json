@@ -1,0 +1,69 @@
+[
+  {
+    "id": "conjunctions",
+    "title": "7과목: 접속사와 관계대명사 - 이유, 조건, 설명 붙이기",
+    "explanation": "<div class=\"explanation-block\">\n    <p>접속사는 짧은 문장을 연결해 상황을 설명하게 해줍니다. 여행에서는 <strong>왜 늦었는지</strong>, <strong>무슨 일이 생기면 어떻게 할지</strong>, 비즈니스에서는 <strong>조건과 후속 조치</strong>를 말할 때 중요합니다.</p>\n\n    <h3>1. because vs so: 이유와 결과</h3>\n    <p><strong>because</strong> 뒤에는 이유, <strong>so</strong> 뒤에는 결과가 옵니다.</p>\n    <div class=\"example-box\">\n      <p><strong>I'm late because my flight was delayed.</strong> 비행기가 지연돼서 늦었습니다.<br>\n      <strong>My flight was delayed, so I'm late.</strong> 비행기가 지연됐고, 그래서 늦었습니다.<br>\n      <strong>I need a quiet room because I have a meeting tomorrow.</strong> 내일 회의가 있어서 조용한 방이 필요합니다.</p>\n      <p><strong>주의:</strong> 한 문장 안에서 <strong>because</strong>와 <strong>so</strong>를 동시에 쓰지 않는 것이 보통입니다. <strong>Because it rained, so...</strong>는 피하세요.</p>\n    </div>\n\n    <h3>2. although/even though: 그런데도</h3>\n    <p><strong>언제 쓰나:</strong> 예상과 다른 결과를 말할 때 씁니다. 불편했지만 괜찮았다, 비쌌지만 좋았다 같은 뉘앙스에 좋습니다.</p>\n    <div class=\"example-box\">\n      <p><strong>Although the hotel was expensive, the location was perfect.</strong> 호텔은 비쌌지만 위치는 완벽했습니다.<br>\n      <strong>Even though it was raining, we still enjoyed the tour.</strong> 비가 왔지만 그래도 투어를 즐겼습니다.</p>\n    </div>\n\n    <h3>3. if / unless: 조건 말하기</h3>\n    <p><strong>if</strong>는 만약, <strong>unless</strong>는 ~하지 않으면입니다.</p>\n    <div class=\"example-box\">\n      <p><strong>If the room is available, I'd like to check in early.</strong> 방이 가능하면 일찍 체크인하고 싶습니다.<br>\n      <strong>Unless we leave now, we'll miss the train.</strong> 지금 출발하지 않으면 기차를 놓칠 겁니다.<br>\n      <strong>If you have any questions, please let me know.</strong> 질문이 있으시면 알려주세요.</p>\n      <p><strong>주의:</strong> unless는 이미 부정 의미가 들어 있습니다. <strong>unless we don't leave</strong>처럼 또 부정하지 마세요.</p>\n    </div>\n\n    <h3>4. when / while / as soon as</h3>\n    <p><strong>when</strong>은 ~할 때, <strong>while</strong>은 ~하는 동안, <strong>as soon as</strong>는 ~하자마자입니다.</p>\n    <div class=\"example-box\">\n      <p><strong>Call me when you arrive.</strong> 도착하면 전화해 주세요.<br>\n      <strong>Someone took my bag while I was sleeping.</strong> 제가 자는 동안 누군가 가방을 가져갔습니다.<br>\n      <strong>I'll email you as soon as I get back to the hotel.</strong> 호텔에 돌아가자마자 이메일드리겠습니다.</p>\n    </div>\n\n    <h3>5. 관계대명사: 명사를 뒤에서 설명하기</h3>\n    <p><strong>who</strong>는 사람, <strong>which/that</strong>은 사물/장소를 설명합니다. 회화에서는 짧게 만드는 것이 중요합니다.</p>\n    <div class=\"example-box\">\n      <p><strong>He's the staff member who helped me.</strong> 저분이 저를 도와준 직원입니다.<br>\n      <strong>This is the hotel that I booked.</strong> 여기가 제가 예약한 호텔입니다.<br>\n      <strong>This is the hotel I booked.</strong> 회화에서는 that을 생략해도 자연스럽습니다.</p>\n      <p><strong>주의:</strong> 뒤에 바로 <strong>주어+동사</strong>가 오면 목적격 관계대명사는 자주 생략합니다. <strong>the room I booked</strong>, <strong>the person I met</strong>.</p>\n    </div>\n\n    <h3>6. where: 장소를 설명하기</h3>\n    <div class=\"example-box\">\n      <p><strong>Is there a place where I can charge my phone?</strong> 휴대폰 충전할 수 있는 곳이 있나요?<br>\n      <strong>I'm looking for a cafe where I can work quietly.</strong> 조용히 일할 수 있는 카페를 찾고 있습니다.</p>\n    </div>\n</div>",
+    "quiz": [
+      {
+        "question": "1. (지각 설명) 비행기가 지연돼서 늦었습니다.\nI'm late _______ my flight was delayed.",
+        "options": ["so", "because", "although"],
+        "answer": 1,
+        "explanation": "뒤에 늦은 이유가 오므로 because를 씁니다."
+      },
+      {
+        "question": "2. (결과 설명) 비행기가 지연됐고, 그래서 늦었습니다.\nMy flight was delayed, _______ I'm late.",
+        "options": ["so", "because", "unless"],
+        "answer": 0,
+        "explanation": "앞 문장의 결과가 뒤에 오므로 so가 맞습니다."
+      },
+      {
+        "question": "3. (후기) 호텔은 비쌌지만 위치는 완벽했습니다.\n_______ the hotel was expensive, the location was perfect.",
+        "options": ["Although", "Because", "Unless"],
+        "answer": 0,
+        "explanation": "비쌌다는 조건과 반대되는 긍정 결과를 말하므로 Although가 자연스럽습니다."
+      },
+      {
+        "question": "4. (조기 체크인) 방이 가능하면 일찍 체크인하고 싶습니다.\n_______ the room is available, I'd like to check in early.",
+        "options": ["If", "Unless", "While"],
+        "answer": 0,
+        "explanation": "조건을 말하는 문장이므로 If를 씁니다."
+      },
+      {
+        "question": "5. (서두르기) 지금 출발하지 않으면 기차를 놓칠 겁니다.\n_______ we leave now, we'll miss the train.",
+        "options": ["If", "Unless", "When"],
+        "answer": 1,
+        "explanation": "unless는 if not, 즉 ~하지 않으면이라는 뜻입니다."
+      },
+      {
+        "question": "6. (도착 후 연락) 도착하자마자 이메일드리겠습니다.\nI'll email you _______ I arrive.",
+        "options": ["as soon as", "while", "unless"],
+        "answer": 0,
+        "explanation": "~하자마자는 as soon as입니다."
+      },
+      {
+        "question": "7. (도난 설명) 제가 자는 동안 누군가 가방을 가져갔습니다.\nSomeone took my bag _______ I was sleeping.",
+        "options": ["during", "while", "because"],
+        "answer": 1,
+        "explanation": "뒤에 주어+동사가 있으므로 while I was sleeping이 맞습니다."
+      },
+      {
+        "question": "8. (직원 설명) 저분이 저를 도와준 직원입니다.\nHe's the staff member _______ helped me.",
+        "options": ["who", "which", "where"],
+        "answer": 0,
+        "explanation": "사람을 설명하고 뒤에서 주어 역할을 하므로 who를 씁니다."
+      },
+      {
+        "question": "9. (호텔 설명) 여기가 제가 예약한 호텔입니다.\nThis is the hotel _______.",
+        "options": ["I booked", "who I booked", "where I booked it"],
+        "answer": 0,
+        "explanation": "목적격 관계대명사 that/which는 회화에서 생략 가능해서 the hotel I booked가 자연스럽습니다."
+      },
+      {
+        "question": "10. (장소 찾기) 조용히 일할 수 있는 카페를 찾고 있습니다.\nI'm looking for a cafe _______ I can work quietly.",
+        "options": ["who", "where", "which"],
+        "answer": 1,
+        "explanation": "장소에서 어떤 일을 할 수 있는지 설명하므로 where가 자연스럽습니다."
+      }
+    ]
+  }
+]

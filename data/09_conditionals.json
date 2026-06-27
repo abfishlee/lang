@@ -1,0 +1,69 @@
+[
+  {
+    "id": "conditionals",
+    "title": "9과목: 조건문과 가정법 - 만약, 후회, 정중한 제안",
+    "explanation": "<div class=\"explanation-block\">\n    <p>조건문과 가정법은 어렵게 보이지만 실제로는 매우 실용적입니다. 여행에서는 <strong>비가 오면 무엇을 할지</strong>, 비즈니스에서는 <strong>가능하면 일정을 바꿀 수 있는지</strong>, 일상에서는 <strong>그때 그랬더라면</strong> 같은 후회를 말할 때 씁니다.</p>\n\n    <h3>1. If + 현재, will/can: 현실적인 미래 조건</h3>\n    <p><strong>언제 쓰나:</strong> 실제로 일어날 수 있는 조건과 그 결과를 말할 때 씁니다.</p>\n    <div class=\"example-box\">\n      <p><strong>If it rains tomorrow, we'll visit a museum.</strong> 내일 비가 오면 박물관에 갈 겁니다.<br>\n      <strong>If the room is ready, can I check in early?</strong> 방이 준비되어 있으면 일찍 체크인할 수 있을까요?<br>\n      <strong>If you have any questions, please let me know.</strong> 질문이 있으시면 알려주세요.</p>\n      <p><strong>주의:</strong> If절에서는 미래 이야기라도 보통 현재형을 씁니다. <strong>If it will rain</strong>이 아니라 <strong>If it rains</strong>입니다.</p>\n    </div>\n\n    <h3>2. If + 과거, would/could: 현재와 다른 상상</h3>\n    <p><strong>언제 쓰나:</strong> 현실과 반대이거나 가능성이 낮은 상상, 부드러운 충고에 씁니다.</p>\n    <div class=\"example-box\">\n      <p><strong>If I had more time, I would visit Chicago too.</strong> 시간이 더 있다면 시카고도 방문할 텐데요.<br>\n      <strong>If I were you, I would take a taxi.</strong> 제가 당신이라면 택시를 탈 것 같습니다.<br>\n      <strong>If we had a bigger budget, we could stay downtown.</strong> 예산이 더 크다면 시내에 묵을 수 있을 텐데요.</p>\n      <p><strong>주의:</strong> 뜻은 현재 상상이지만 형태는 과거입니다. 그래서 <strong>If I were you</strong>가 자연스럽습니다.</p>\n    </div>\n\n    <h3>3. If + had p.p, would have p.p: 과거 후회</h3>\n    <p><strong>언제 쓰나:</strong> 이미 지나간 일을 반대로 가정하며 후회하거나 원인을 분석할 때 씁니다.</p>\n    <div class=\"example-box\">\n      <p><strong>If I had checked the address, I wouldn't have gotten lost.</strong> 주소를 확인했더라면 길을 잃지 않았을 텐데요.<br>\n      <strong>If we had left earlier, we wouldn't have missed the flight.</strong> 더 일찍 출발했더라면 비행기를 놓치지 않았을 겁니다.</p>\n      <p><strong>활용 팁:</strong> 이 표현은 자책/후회뿐 아니라 문제 원인을 설명할 때도 씁니다.</p>\n    </div>\n\n    <h3>4. Could/Would로 더 공손하게 제안하기</h3>\n    <p>가정법 형태는 비즈니스에서 요청을 부드럽게 만듭니다.</p>\n    <div class=\"example-box\">\n      <p><strong>Would it be possible to reschedule?</strong> 일정을 변경할 수 있을까요?<br>\n      <strong>Could we move the meeting to Friday?</strong> 회의를 금요일로 옮길 수 있을까요?<br>\n      <strong>It would be helpful if you could send the file today.</strong> 오늘 파일을 보내주시면 도움이 되겠습니다.</p>\n      <p><strong>비즈니스 팁:</strong> <strong>Send me the file today</strong>보다 훨씬 부드럽고 협업적인 말투입니다.</p>\n    </div>\n\n    <h3>5. I wish: 현재 아쉬움과 과거 후회</h3>\n    <div class=\"example-box\">\n      <p><strong>I wish I could speak English more fluently.</strong> 영어를 더 유창하게 할 수 있으면 좋을 텐데요.<br>\n      <strong>I wish I had brought a jacket.</strong> 재킷을 가져왔더라면 좋았을 텐데요.<br>\n      <strong>I wish I knew the answer.</strong> 답을 알면 좋을 텐데요.</p>\n      <p><strong>주의:</strong> 현재 아쉬움은 I wish + 과거형, 과거 후회는 I wish + had p.p입니다.</p>\n    </div>\n\n    <h3>6. What if...? 혹시 ~하면 어떡하지?</h3>\n    <p><strong>언제 쓰나:</strong> 걱정, 가능성, 대안을 말할 때 씁니다.</p>\n    <div class=\"example-box\">\n      <p><strong>What if we miss the last train?</strong> 막차를 놓치면 어떡하죠?<br>\n      <strong>What if the client asks about pricing?</strong> 고객이 가격에 대해 물어보면 어떡하죠?<br>\n      <strong>What if we take a taxi instead?</strong> 대신 택시를 타는 건 어떨까요?</p>\n    </div>\n</div>",
+    "quiz": [
+      {
+        "question": "1. (내일 계획) 내일 비가 오면 박물관에 갈 겁니다.\nIf it _______ tomorrow, we _______ visit a museum.",
+        "options": ["rains / will", "will rain / will", "rained / would"],
+        "answer": 0,
+        "explanation": "현실적인 미래 조건은 If + 현재형, will + 동사원형입니다."
+      },
+      {
+        "question": "2. (조기 체크인) 방이 준비되어 있으면 일찍 체크인할 수 있을까요?\nIf the room _______ ready, can I check in early?",
+        "options": ["is", "will be", "were"],
+        "answer": 0,
+        "explanation": "If절에서는 미래 의미라도 현재형 is를 씁니다."
+      },
+      {
+        "question": "3. (상상) 시간이 더 있다면 시카고도 방문할 텐데요.\nIf I _______ more time, I _______ visit Chicago too.",
+        "options": ["have / will", "had / would", "had had / would have"],
+        "answer": 1,
+        "explanation": "현재와 다른 상상은 If + 과거형, would + 동사원형입니다."
+      },
+      {
+        "question": "4. (충고) 제가 당신이라면 택시를 탈 것 같습니다.\nIf I _______ you, I would take a taxi.",
+        "options": ["am", "was", "were"],
+        "answer": 2,
+        "explanation": "가정법에서 If I were you가 자연스럽고 표준적인 표현입니다."
+      },
+      {
+        "question": "5. (후회) 주소를 확인했더라면 길을 잃지 않았을 텐데요.\nIf I _______ the address, I wouldn't have gotten lost.",
+        "options": ["checked", "had checked", "check"],
+        "answer": 1,
+        "explanation": "과거에 하지 못한 일을 후회할 때는 If + had p.p를 씁니다."
+      },
+      {
+        "question": "6. (일정 변경) 일정을 변경할 수 있을까요?\n_______ it be possible to reschedule?",
+        "options": ["Would", "Will", "Did"],
+        "answer": 0,
+        "explanation": "Would it be possible to...?는 매우 공손한 요청 표현입니다."
+      },
+      {
+        "question": "7. (비즈니스 요청) 오늘 파일을 보내주시면 도움이 되겠습니다.\nIt would be helpful if you _______ send the file today.",
+        "options": ["can", "could", "will"],
+        "answer": 1,
+        "explanation": "if you could...는 정중한 요청에 자주 쓰입니다."
+      },
+      {
+        "question": "8. (현재 아쉬움) 영어를 더 유창하게 할 수 있으면 좋을 텐데요.\nI wish I _______ speak English more fluently.",
+        "options": ["can", "could", "will"],
+        "answer": 1,
+        "explanation": "현재 능력에 대한 아쉬움은 I wish I could...를 씁니다."
+      },
+      {
+        "question": "9. (과거 후회) 재킷을 가져왔더라면 좋았을 텐데요.\nI wish I _______ a jacket.",
+        "options": ["brought", "had brought", "bring"],
+        "answer": 1,
+        "explanation": "과거에 하지 않은 일에 대한 후회는 I wish + had p.p입니다."
+      },
+      {
+        "question": "10. (걱정) 막차를 놓치면 어떡하죠?\n_______ we miss the last train?",
+        "options": ["What if", "Even if", "As if"],
+        "answer": 0,
+        "explanation": "혹시 ~하면 어떡하지?는 What if...?로 말합니다."
+      }
+    ]
+  }
+]

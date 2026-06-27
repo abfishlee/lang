@@ -1,0 +1,10 @@
+{
+  "host": "your-home-server-ip-or-domain",
+  "port": 22,
+  "username": "your-ssh-username",
+  "password": "your-ssh-password-or-leave-empty-if-using-key",
+  "sshKeyPath": "C:/Users/your-name/.ssh/id_rsa",
+  "remotePath": "/opt/lang",
+  "appPort": 9002,
+  "notes": "Copy this file to home-server.config.json and fill in your real server information. The real config file is ignored by git."
+}

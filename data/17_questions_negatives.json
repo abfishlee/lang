@@ -1,0 +1,69 @@
+[
+  {
+    "id": "questions-negatives",
+    "title": "17과목: 부정문과 의문사 - 못 알아들었을 때 다시 묻는 힘",
+    "explanation": "<div class=\"explanation-block\">\n    <p>여행과 비즈니스에서 진짜 필요한 문법은 긴 문장을 만드는 능력보다 <strong>정확히 묻고, 아니라고 말하고, 모르면 다시 확인하는 능력</strong>입니다. 이 과목은 부정문과 의문사를 실제 생존 회화에 맞춰 훈련합니다.</p>\n\n    <h3>1. 부정문: don't / doesn't / didn't</h3>\n    <p><strong>언제 쓰나:</strong> 가지고 있지 않다, 이해하지 못했다, 원하지 않는다, 작동하지 않는다고 말할 때 씁니다.</p>\n    <div class=\"example-box\">\n      <p><strong>I don't have any cash.</strong> 현금이 없습니다.<br>\n      <strong>I don't understand.</strong> 이해하지 못했습니다.<br>\n      <strong>This card doesn't work.</strong> 이 카드가 작동하지 않습니다.<br>\n      <strong>I didn't receive the confirmation email.</strong> 확인 이메일을 받지 못했습니다.</p>\n      <p><strong>주의:</strong> 과거 부정문에서는 동사를 과거형으로 만들지 않습니다. <strong>I didn't received</strong>가 아니라 <strong>I didn't receive</strong>입니다.</p>\n    </div>\n\n    <h3>2. be동사 부정문: isn't / aren't / wasn't</h3>\n    <p><strong>언제 쓰나:</strong> 상태, 위치, 포함 여부, 예약 정보가 맞지 않을 때 씁니다.</p>\n    <div class=\"example-box\">\n      <p><strong>This isn't my order.</strong> 이건 제 주문이 아닙니다.<br>\n      <strong>The tip isn't included.</strong> 팁이 포함되어 있지 않습니다.<br>\n      <strong>We aren't ready to order yet.</strong> 아직 주문할 준비가 안 됐습니다.<br>\n      <strong>The room wasn't clean.</strong> 방이 깨끗하지 않았습니다.</p>\n      <p><strong>회화 팁:</strong> 불만을 말할 때는 <strong>This is wrong</strong>보다 <strong>I think this isn't what I ordered</strong>가 더 부드럽습니다.</p>\n    </div>\n\n    <h3>3. What / Which: 무엇인지, 어느 쪽인지</h3>\n    <p><strong>What</strong>은 열린 질문, <strong>Which</strong>는 선택지 중 하나를 고를 때 씁니다.</p>\n    <div class=\"example-box\">\n      <p><strong>What do you recommend?</strong> 무엇을 추천하시나요?<br>\n      <strong>What does this mean?</strong> 이게 무슨 뜻인가요?<br>\n      <strong>Which line should I take?</strong> 어느 노선을 타야 하나요?<br>\n      <strong>Which option is better for a short trip?</strong> 짧은 여행에는 어느 옵션이 더 좋나요?</p>\n    </div>\n\n    <h3>4. Where / When: 장소와 시간 확인</h3>\n    <p><strong>언제 쓰나:</strong> 게이트, 화장실, 미팅 장소, 픽업 장소, 시간 확인에 씁니다.</p>\n    <div class=\"example-box\">\n      <p><strong>Where is the baggage claim?</strong> 수하물 찾는 곳이 어디인가요?<br>\n      <strong>Where should I meet the driver?</strong> 기사님을 어디서 만나야 하나요?<br>\n      <strong>When does boarding start?</strong> 탑승은 언제 시작하나요?<br>\n      <strong>When is a good time to follow up?</strong> 언제 다시 연락드리면 좋을까요?</p>\n    </div>\n\n    <h3>5. How much / How long / How far</h3>\n    <p>여행에서는 how 질문이 돈, 시간, 거리와 직접 연결됩니다.</p>\n    <div class=\"example-box\">\n      <p><strong>How much is it?</strong> 얼마인가요?<br>\n      <strong>How much is the cancellation fee?</strong> 취소 수수료가 얼마인가요?<br>\n      <strong>How long will it take?</strong> 얼마나 걸릴까요?<br>\n      <strong>How far is it from here?</strong> 여기서 얼마나 먼가요?</p>\n      <p><strong>주의:</strong> 시간은 <strong>How long</strong>, 가격은 <strong>How much</strong>, 거리는 <strong>How far</strong>입니다.</p>\n    </div>\n\n    <h3>6. Could you clarify...? 다시 확인하는 비즈니스 영어</h3>\n    <p><strong>언제 쓰나:</strong> 상대 말을 이해하지 못했거나, 조건/가격/일정을 정확히 확인해야 할 때 씁니다.</p>\n    <div class=\"example-box\">\n      <p><strong>Could you clarify what you mean by that?</strong> 그 말씀이 어떤 의미인지 조금 더 설명해 주실 수 있을까요?<br>\n      <strong>Could you confirm the meeting time?</strong> 회의 시간을 확인해 주실 수 있을까요?<br>\n      <strong>Could you write that down for me?</strong> 그것을 적어주실 수 있을까요?</p>\n      <p><strong>활용 팁:</strong> 알아듣지 못했는데 이해한 척하는 것이 더 위험합니다. 비즈니스에서는 <strong>clarify</strong>, 여행에서는 <strong>say that again</strong>이 안전장치입니다.</p>\n    </div>\n</div>",
+    "quiz": [
+      {
+        "question": "1. (결제 전) 현금이 없습니다.\nI _______ have any cash.",
+        "options": ["don't", "am not", "didn't"],
+        "answer": 0,
+        "explanation": "현재 가지고 있지 않다는 일반동사 부정문이므로 don't have를 씁니다."
+      },
+      {
+        "question": "2. (카드 문제) 이 카드가 작동하지 않습니다.\nThis card _______ work.",
+        "options": ["isn't", "doesn't", "don't"],
+        "answer": 1,
+        "explanation": "This card는 3인칭 단수이고 work는 일반동사이므로 doesn't work가 맞습니다."
+      },
+      {
+        "question": "3. (메일 문제) 확인 이메일을 받지 못했습니다.\nI didn't _______ the confirmation email.",
+        "options": ["received", "receive", "receiving"],
+        "answer": 1,
+        "explanation": "didn't 뒤에는 동사원형이 옵니다. didn't receive가 맞습니다."
+      },
+      {
+        "question": "4. (주문 확인) 이건 제 주문이 아닙니다.\nThis _______ my order.",
+        "options": ["doesn't", "isn't", "don't"],
+        "answer": 1,
+        "explanation": "주문이 내 것이 아니라는 상태/정체를 말하므로 isn't를 씁니다."
+      },
+      {
+        "question": "5. (추천 요청) 무엇을 추천하시나요?\n_______ do you recommend?",
+        "options": ["What", "Which", "Where"],
+        "answer": 0,
+        "explanation": "선택지가 정해지지 않은 열린 추천 질문은 What do you recommend?가 자연스럽습니다."
+      },
+      {
+        "question": "6. (노선 선택) 어느 노선을 타야 하나요?\n_______ line should I take?",
+        "options": ["What", "Which", "When"],
+        "answer": 1,
+        "explanation": "여러 노선 중 하나를 고르는 질문이므로 Which line이 맞습니다."
+      },
+      {
+        "question": "7. (공항에서) 수하물 찾는 곳이 어디인가요?\n_______ is the baggage claim?",
+        "options": ["When", "Where", "How far"],
+        "answer": 1,
+        "explanation": "장소를 묻는 질문이므로 Where is...?를 씁니다."
+      },
+      {
+        "question": "8. (택시에서) 얼마나 걸릴까요?\n_______ will it take?",
+        "options": ["How much", "How long", "How far"],
+        "answer": 1,
+        "explanation": "걸리는 시간은 How long will it take?라고 묻습니다."
+      },
+      {
+        "question": "9. (비용 확인) 취소 수수료가 얼마인가요?\n_______ is the cancellation fee?",
+        "options": ["How much", "How long", "How far"],
+        "answer": 0,
+        "explanation": "가격이나 금액은 How much로 묻습니다."
+      },
+      {
+        "question": "10. (비즈니스 미팅) 그 말씀이 어떤 의미인지 설명해 주실 수 있을까요?\nCould you _______ what you mean by that?",
+        "options": ["clarify", "clean", "clear"],
+        "answer": 0,
+        "explanation": "의미를 명확히 설명해 달라고 할 때는 clarify를 씁니다."
+      }
+    ]
+  }
+]

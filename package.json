@@ -1,0 +1,16 @@
+{
+  "name": "lang",
+  "version": "1.0.0",
+  "main": "script.js",
+  "scripts": {
+    "start": "node server.js",
+    "validate": "node -e \"const fs=require('fs'),p=require('path');for(const f of fs.readdirSync('data').filter(x=>x.endsWith('.json'))){const d=JSON.parse(fs.readFileSync(p.join('data',f),'utf8'));if(!Array.isArray(d))throw new Error(f+' must export an array');for(const l of d){if(!l.id||!l.title||!l.explanation||!Array.isArray(l.quiz))throw new Error(f+' has an invalid lesson');for(const q of l.quiz){if(!q.question||!Array.isArray(q.options)||q.answer<0||q.answer>=q.options.length||!q.explanation)throw new Error(f+' has an invalid quiz item');}}}console.log('Lesson data is valid.');\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

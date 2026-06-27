@@ -1,0 +1,69 @@
+[
+  {
+    "id": "everyday-english-1",
+    "title": "13과목: 현지 일상 영어 1 - 스몰토크와 대화 이어가기",
+    "explanation": "<div class=\"explanation-block\">\n    <p>미국에서 <strong>How are you?</strong>는 진짜 건강 상태를 묻는 말이라기보다 대화의 문을 여는 인사입니다. 일상 영어의 목표는 길고 완벽하게 말하는 것이 아니라, <strong>짧게 반응하고 자연스럽게 한 문장 더 붙이는 것</strong>입니다.</p>\n\n    <h3>1. 기본 스몰토크: 짧고 밝게 답하기</h3>\n    <div class=\"example-box\">\n      <p><strong>Staff:</strong> How's your day going?<br>\n      <strong>You:</strong> Pretty good, thanks. How about you?</p>\n      <p><strong>Cashier:</strong> How are you doing today?<br>\n      <strong>You:</strong> I'm doing well, thanks.</p>\n      <p><strong>주의:</strong> 계산대나 엘리베이터에서 길게 개인사를 설명할 필요는 없습니다. <strong>Good, thanks</strong> 정도면 충분합니다.</p>\n    </div>\n\n    <h3>2. 여행자 자기소개</h3>\n    <div class=\"example-box\">\n      <p><strong>I'm visiting from Korea.</strong> 한국에서 여행 왔습니다.<br>\n      <strong>It's my first time in the U.S.</strong> 미국은 처음입니다.<br>\n      <strong>I'm here for a short trip and a few meetings.</strong> 짧은 여행과 몇 건의 미팅 때문에 왔습니다.<br>\n      <strong>I'm still getting used to the city.</strong> 아직 이 도시에 적응하는 중입니다.</p>\n    </div>\n\n    <h3>3. 대화 이어가기: 질문 하나 더 붙이기</h3>\n    <p>대화가 끊기지 않게 하려면 내 이야기 뒤에 질문을 하나 붙이면 됩니다.</p>\n    <div class=\"example-box\">\n      <p><strong>I just arrived yesterday. Do you have any local recommendations?</strong><br>\n      어제 막 도착했어요. 현지 추천 있으신가요?</p>\n      <p><strong>I'm here for work. Is this area usually this busy?</strong><br>\n      일 때문에 왔어요. 이 근처는 원래 이렇게 붐비나요?</p>\n      <p><strong>That sounds interesting. How did you get into that?</strong><br>\n      흥미롭네요. 그 일은 어떻게 시작하게 되셨어요?</p>\n    </div>\n\n    <h3>4. 못 알아들었을 때 자연스럽게 다시 묻기</h3>\n    <div class=\"example-box\">\n      <p><strong>Sorry, could you say that again?</strong> 죄송하지만 다시 말씀해 주실 수 있나요?<br>\n      <strong>Could you speak a little more slowly?</strong> 조금만 천천히 말씀해 주실 수 있나요?<br>\n      <strong>What does that mean?</strong> 그게 무슨 뜻인가요?<br>\n      <strong>Let me make sure I understood.</strong> 제가 제대로 이해했는지 확인해 볼게요.</p>\n      <p><strong>활용 팁:</strong> 못 알아들었을 때 웃고 넘기지 말고 바로 확인하세요. 여행 안전과 비즈니스 정확도에 중요합니다.</p>\n    </div>\n\n    <h3>5. 약속 잡기와 헤어지기</h3>\n    <div class=\"example-box\">\n      <p><strong>We should catch up over coffee sometime.</strong> 조만간 커피 마시면서 이야기 나눠요.<br>\n      <strong>Sounds like a plan.</strong> 좋아요, 그렇게 해요.<br>\n      <strong>I have to run, but it was great talking to you.</strong> 가봐야 하지만 이야기 즐거웠습니다.<br>\n      <strong>Let's keep in touch.</strong> 계속 연락해요.</p>\n    </div>\n\n    <h3>6. 가벼운 의견 말하기</h3>\n    <div class=\"example-box\">\n      <p><strong>I think this place is great.</strong> 이곳 정말 좋은 것 같아요.<br>\n      <strong>I'm not sure, but it looks interesting.</strong> 확실하진 않지만 흥미로워 보여요.<br>\n      <strong>I'd rather go somewhere quieter.</strong> 저는 차라리 더 조용한 곳에 가고 싶어요.</p>\n      <p><strong>주의:</strong> 반대 의견은 <strong>No, that's bad</strong>보다 <strong>I'm not sure</strong>, <strong>I'd rather...</strong>로 부드럽게 말하는 것이 자연스럽습니다.</p>\n    </div>\n</div>",
+    "quiz": [
+      {
+        "question": "1. (계산대 인사) 오늘 하루 어떠세요? / 괜찮아요, 감사합니다.\nPretty good, _______.",
+        "options": ["thanks", "please", "sorry"],
+        "answer": 0,
+        "explanation": "가벼운 인사에는 Pretty good, thanks.가 자연스럽습니다."
+      },
+      {
+        "question": "2. (자기소개) 한국에서 여행 왔습니다.\nI'm visiting _______ Korea.",
+        "options": ["from", "to", "at"],
+        "answer": 0,
+        "explanation": "~에서 왔다고 말할 때 visiting from Korea를 씁니다."
+      },
+      {
+        "question": "3. (첫 방문) 미국은 처음입니다.\nIt's my first time _______ the U.S.",
+        "options": ["in", "on", "at"],
+        "answer": 0,
+        "explanation": "나라/도시 안에 있다는 의미로 in the U.S.를 씁니다."
+      },
+      {
+        "question": "4. (추천 요청) 현지 추천 있으신가요?\nDo you have any local _______?",
+        "options": ["recommendations", "recommends", "recommended"],
+        "answer": 0,
+        "explanation": "추천할 만한 것들은 recommendations라고 합니다."
+      },
+      {
+        "question": "5. (다시 묻기) 다시 말씀해 주실 수 있나요?\nCould you say that _______?",
+        "options": ["again", "slow", "back"],
+        "answer": 0,
+        "explanation": "다시 말해달라는 Could you say that again?입니다."
+      },
+      {
+        "question": "6. (확인) 제가 제대로 이해했는지 확인해 볼게요.\nLet me make sure I _______.",
+        "options": ["understood", "stand", "listen"],
+        "answer": 0,
+        "explanation": "이해했는지 확인하겠다는 Let me make sure I understood.가 자연스럽습니다."
+      },
+      {
+        "question": "7. (약속) 조만간 커피 마시면서 이야기 나눠요.\nWe should catch up _______ coffee sometime.",
+        "options": ["over", "on", "at"],
+        "answer": 0,
+        "explanation": "커피를 마시며 이야기하다는 catch up over coffee입니다."
+      },
+      {
+        "question": "8. (동의) 좋아요, 그렇게 해요.\nSounds like a _______.",
+        "options": ["plan", "promise", "schedule"],
+        "answer": 0,
+        "explanation": "상대 제안에 동의할 때 Sounds like a plan.을 씁니다."
+      },
+      {
+        "question": "9. (헤어질 때) 가봐야 하지만 이야기 즐거웠습니다.\nI have to _______, but it was great talking to you.",
+        "options": ["run", "walk", "go away"],
+        "answer": 0,
+        "explanation": "I have to run은 '이제 가봐야 해요'라는 자연스러운 표현입니다."
+      },
+      {
+        "question": "10. (부드러운 선호) 저는 차라리 더 조용한 곳에 가고 싶어요.\nI'd _______ go somewhere quieter.",
+        "options": ["rather", "better", "more"],
+        "answer": 0,
+        "explanation": "차라리 ~하고 싶다는 I'd rather + 동사원형입니다."
+      }
+    ]
+  }
+]
