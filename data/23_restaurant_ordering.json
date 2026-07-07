@@ -1,0 +1,150 @@
+[
+  {
+    "id": "restaurant_ordering",
+    "level": "basic",
+    "title": "24과목: 식당 영어 A to Z - 예약부터 계산까지 한 흐름으로",
+    "explanation": "<div class=\"explanation-block\">\n    <p>여행 중 하루 세 번은 반드시 마주치는 식당. 예약 → 착석 → 주문 → 요청 → 문제 해결 → 계산의 <strong>여섯 장면</strong>이 매번 같은 순서로 반복되므로, 장면별 고정 표현만 익히면 대부분의 대화가 예측 가능해집니다.</p>\n\n    <h3>1. 예약과 대기</h3>\n    <div class=\"example-box\">\n      <p><strong>I'd like to make a reservation for two at 7 p.m.</strong> 7시에 2명 예약하고 싶습니다.<br>\n      <strong>Do you have a table for three?</strong> 3명 자리 있나요?<br>\n      <strong>How long is the wait?</strong> 대기가 얼마나 되나요?<br>\n      <strong>Could we sit by the window?</strong> 창가에 앉을 수 있을까요?</p>\n      <p><strong>활용 팁:</strong> 인원은 <strong>for + 숫자</strong>, 시간은 <strong>at + 시각</strong>. 웨이팅 리스트에 이름을 올릴 땐 <strong>Could you put us on the waiting list?</strong></p>\n    </div>\n\n    <h3>2. 주문의 만능 패턴: I'll have / Could I get</h3>\n    <div class=\"example-box\">\n      <p><strong>I'll have the salmon, please.</strong> 연어로 할게요.<br>\n      <strong>Could I get the steak, medium rare?</strong> 스테이크 미디엄 레어로 주시겠어요?<br>\n      <strong>What do you recommend?</strong> 추천 메뉴가 뭔가요?<br>\n      <strong>I'll have the same.</strong> 같은 걸로 할게요.</p>\n      <p><strong>주의:</strong> 메뉴판의 특정 요리는 <strong>the</strong>를 붙입니다(I'll have the pasta). 스테이크 굽기: rare → medium rare → medium → medium well → well done.</p>\n    </div>\n\n    <h3>3. 요청과 추가 주문</h3>\n    <div class=\"example-box\">\n      <p><strong>Could we get some more water, please?</strong> 물 좀 더 주시겠어요?<br>\n      <strong>Can I have this without onions?</strong> 양파 빼고 주실 수 있나요?<br>\n      <strong>Is this dish spicy?</strong> 이 요리 맵나요?<br>\n      <strong>Could you wrap this up to go?</strong> 남은 것 포장해 주시겠어요?</p>\n      <p><strong>활용 팁:</strong> 재료 빼기 = <strong>without + 재료</strong>, 알레르기 = <strong>I'm allergic to nuts.</strong> 미국은 남은 음식 포장(to-go box)이 아주 자연스럽습니다.</p>\n    </div>\n\n    <h3>4. 문제가 생겼을 때</h3>\n    <div class=\"example-box\">\n      <p><strong>Excuse me, this isn't what I ordered.</strong> 제가 주문한 게 아닌데요.<br>\n      <strong>I'm sorry, but my food is cold.</strong> 죄송한데 음식이 식었어요.<br>\n      <strong>We've been waiting for 30 minutes.</strong> 30분째 기다리고 있어요.</p>\n      <p><strong>주의:</strong> 항의도 <strong>Excuse me / I'm sorry, but</strong>으로 시작하면 부드럽게 전달됩니다. 사실만 담담하게 말하는 것이 가장 빠른 해결책.</p>\n    </div>\n\n    <h3>5. 계산: 따로? 같이? 팁은?</h3>\n    <div class=\"example-box\">\n      <p><strong>Could we have the check, please?</strong> 계산서 주시겠어요? (영국은 bill)<br>\n      <strong>We'd like to split the bill.</strong> 나눠서 계산할게요.<br>\n      <strong>It's on me.</strong> 제가 살게요.<br>\n      <strong>Is the tip included?</strong> 팁이 포함되어 있나요?</p>\n      <p><strong>활용 팁:</strong> 미국 테이블 서비스 팁은 15~20%. 영수증에 gratuity(봉사료)가 이미 포함된 경우(대인원)도 있으니 확인 후 이중 팁을 피하세요.</p>\n    </div>\n  </div>",
+    "quiz": [
+      {
+        "question": "1. (전화 예약) 오늘 저녁 7시, 2명 예약을 하고 싶다.\nI'd like to make a _______ for two at 7 p.m.",
+        "options": [
+          "reservation",
+          "promise",
+          "booking paper"
+        ],
+        "answer": 0,
+        "explanation": "make a reservation이 표준. promise는 '약속(다짐)'이라 예약에 쓰지 않습니다."
+      },
+      {
+        "question": "2. (입구에서) 3명 자리가 있는지 묻고 싶다.\nDo you have a _______ for three?",
+        "options": [
+          "table",
+          "chair",
+          "room"
+        ],
+        "answer": 0,
+        "explanation": "인원수 자리는 a table for + 숫자. room은 객실/공간을 뜻해 어색합니다."
+      },
+      {
+        "question": "3. (대기) 웨이팅이 얼마나 되는지 묻는 표현은?",
+        "options": [
+          "How long is the wait?",
+          "How much is waiting?",
+          "When is my table born?"
+        ],
+        "answer": 0,
+        "explanation": "How long is the wait? / How long do we have to wait?이 자연스러운 대기 시간 질문입니다."
+      },
+      {
+        "question": "4. (주문) 메뉴판의 연어 요리를 주문하려 한다. 가장 자연스러운 것은?",
+        "options": [
+          "I'll have the salmon, please.",
+          "I want salmon fish now.",
+          "Salmon, come here."
+        ],
+        "answer": 0,
+        "explanation": "I'll have the + 메뉴가 표준 주문 패턴. 메뉴판의 특정 요리에는 the를 붙입니다."
+      },
+      {
+        "question": "5. (주문) 스테이크를 '미디엄 레어'로 요청하는 문장은?",
+        "options": [
+          "Could I get the steak, medium rare?",
+          "Make my steak middle red.",
+          "Steak, half cooked, hurry."
+        ],
+        "answer": 0,
+        "explanation": "굽기 정도는 요리명 뒤에 콤마로 덧붙입니다. rare→medium rare→medium→well done 순서도 암기."
+      },
+      {
+        "question": "6. (주문) 추천 메뉴를 묻고 싶다.\nWhat do you _______?",
+        "options": [
+          "recommend",
+          "advise me food",
+          "think best dish"
+        ],
+        "answer": 0,
+        "explanation": "What do you recommend?가 표준. What's popular here?도 같은 상황에서 씁니다."
+      },
+      {
+        "question": "7. (요청) 양파를 빼 달라고 부탁하려 한다.\nCan I have this _______ onions?",
+        "options": [
+          "without",
+          "no",
+          "out of"
+        ],
+        "answer": 0,
+        "explanation": "재료 제외는 without + 재료. 알레르기는 I'm allergic to ~로 미리 알리는 것이 안전합니다."
+      },
+      {
+        "question": "8. (요청) 물을 더 부탁하는 정중한 표현은?",
+        "options": [
+          "Could we get some more water, please?",
+          "Water! More!",
+          "You must bring water again."
+        ],
+        "answer": 0,
+        "explanation": "Could we get ~, please?가 만능 정중 요청 패턴입니다."
+      },
+      {
+        "question": "9. (문제) 주문과 다른 음식이 나왔다. 첫 마디로 가장 적절한 것은?",
+        "options": [
+          "Excuse me, this isn't what I ordered.",
+          "Wrong! Take it back!",
+          "Who made this mistake?"
+        ],
+        "answer": 0,
+        "explanation": "Excuse me + 사실 전달이 가장 빠르고 부드러운 해결. 비난형 표현은 대화를 꼬이게 합니다."
+      },
+      {
+        "question": "10. (포장) 남은 음식을 포장해 달라고 부탁하려 한다.\nCould you _______ this up to go?",
+        "options": [
+          "wrap",
+          "cover",
+          "fold"
+        ],
+        "answer": 0,
+        "explanation": "wrap ~ up to go = 포장하다. Can I get a to-go box?라고 상자를 요청해도 됩니다."
+      },
+      {
+        "question": "11. (계산) 계산서를 요청하는 미국식 표현은?",
+        "options": [
+          "Could we have the check, please?",
+          "Give me money paper.",
+          "Where is the calculator?"
+        ],
+        "answer": 0,
+        "explanation": "미국=check, 영국=bill. Could we have the check, please?가 표준입니다."
+      },
+      {
+        "question": "12. (계산) 각자 나눠서 계산하고 싶다.\nWe'd like to _______ the bill.",
+        "options": [
+          "split",
+          "cut",
+          "divide to"
+        ],
+        "answer": 0,
+        "explanation": "split the bill이 관용 표현. 반대로 한 사람이 살 때는 It's on me."
+      },
+      {
+        "question": "13. (계산) 대인원 식사 후 영수증에 'gratuity 18% included'가 보인다. 의미는?",
+        "options": [
+          "봉사료 18%가 이미 포함되어 추가 팁이 필수는 아니다",
+          "18% 할인을 받았다",
+          "음식의 18%가 무료다"
+        ],
+        "answer": 0,
+        "explanation": "gratuity=봉사료(팁). 이미 포함됐다면 이중 팁을 낼 필요가 없습니다. 계산 전 확인 습관!"
+      },
+      {
+        "question": "14. (식사 중) 직원이 'How is everything?'이라고 물었다. 자연스러운 대답은?",
+        "options": [
+          "Everything's great, thank you.",
+          "Everything is everything.",
+          "You again?"
+        ],
+        "answer": 0,
+        "explanation": "미국 식당의 중간 점검 인사입니다. 문제가 있으면 이때 Actually, could we get ~로 요청하면 됩니다."
+      }
+    ]
+  }
+]

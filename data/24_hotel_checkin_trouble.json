@@ -1,0 +1,150 @@
+[
+  {
+    "id": "hotel_checkin_trouble",
+    "level": "intermediate",
+    "title": "25과목: 호텔 체크인·트러블 해결 - 프런트에서 당황하지 않기",
+    "explanation": "<div class=\"explanation-block\">\n    <p>호텔 대화는 체크인 → 요청 → 문제 신고 → 체크아웃의 흐름이 정해져 있고, 프런트 직원의 질문도 패턴화되어 있습니다. 특히 <strong>문제 신고</strong>는 표현 몇 개만 알면 스트레스가 절반으로 줄어듭니다.</p>\n\n    <h3>1. 체크인: 예약 확인</h3>\n    <div class=\"example-box\">\n      <p><strong>Hi, I have a reservation under Lee.</strong> Lee 이름으로 예약했습니다.<br>\n      <strong>Q. Could I see your ID and the credit card on file?</strong> 신분증과 예약 카드를 보여주시겠어요?<br>\n      <strong>Q. Here's your key card. Breakfast is from 7 to 10.</strong></p>\n      <p><strong>핵심:</strong> 예약자명은 <strong>under + 이름</strong>. 보증금 안내 <strong>We'll place a deposit hold on your card.</strong>(카드 가승인)를 알아들으면 놀라지 않습니다.</p>\n    </div>\n\n    <h3>2. 요청: 얼리 체크인·레이트 체크아웃·짐 보관</h3>\n    <div class=\"example-box\">\n      <p><strong>Is early check-in available?</strong> 얼리 체크인 가능한가요?<br>\n      <strong>Could I get a late check-out, maybe until 1 p.m.?</strong> 1시까지 레이트 체크아웃 될까요?<br>\n      <strong>Could you keep my luggage until 3?</strong> 3시까지 짐을 맡아주시겠어요?<br>\n      <strong>Could I get a wake-up call at 6?</strong> 6시에 모닝콜 부탁드려요.</p>\n      <p><strong>활용 팁:</strong> 안 될 수도 있는 요청은 <strong>Is ~ available? / Could I ~, maybe ...?</strong>처럼 여지를 두면 성공률이 올라갑니다.</p>\n    </div>\n\n    <h3>3. 객실 문제 신고: isn't working 3형제</h3>\n    <div class=\"example-box\">\n      <p><strong>The air conditioning isn't working.</strong> 에어컨이 작동하지 않아요.<br>\n      <strong>The Wi-Fi in my room keeps disconnecting.</strong> 방 와이파이가 자꾸 끊겨요.<br>\n      <strong>There's no hot water.</strong> 온수가 안 나와요.<br>\n      <strong>Could you send someone to take a look?</strong> 사람을 보내 봐 주시겠어요?</p>\n      <p><strong>핵심:</strong> 고장=<strong>isn't working</strong>, 반복 문제=<strong>keeps + ~ing</strong>, 없음=<strong>There's no ~</strong>. 이 세 패턴이면 거의 모든 시설 문제를 설명할 수 있습니다.</p>\n    </div>\n\n    <h3>4. 방 변경 요청</h3>\n    <div class=\"example-box\">\n      <p><strong>The room next door is quite noisy. Could I switch to another room?</strong> 옆방이 시끄러운데 방을 바꿀 수 있을까요?<br>\n      <strong>I asked for a non-smoking room, but this one smells of smoke.</strong> 금연실을 요청했는데 담배 냄새가 납니다.</p>\n      <p><strong>활용 팁:</strong> 이유(사실) + 요청의 2단 구성. 업그레이드를 노린다면 <strong>If a room with a better view is available, we'd really appreciate it.</strong></p>\n    </div>\n\n    <h3>5. 체크아웃과 요금 확인</h3>\n    <div class=\"example-box\">\n      <p><strong>I'd like to check out, please. Room 705.</strong><br>\n      <strong>What's this charge for?</strong> 이 요금은 뭔가요?<br>\n      <strong>I didn't use anything from the minibar.</strong> 미니바는 사용하지 않았습니다.<br>\n      <strong>Could you email me the receipt?</strong> 영수증을 이메일로 보내주시겠어요?</p>\n      <p><strong>주의:</strong> 이해 안 되는 청구 항목은 <strong>What's this charge for?</strong> 한 마디로 확인. 보증금 가승인은 며칠 후 자동 해제됩니다(When will the deposit hold be released?).</p>\n    </div>\n  </div>",
+    "quiz": [
+      {
+        "question": "1. (체크인) 'Lee'라는 이름으로 예약했다고 말하려 한다.\nI have a reservation _______ Lee.",
+        "options": [
+          "under",
+          "by",
+          "from"
+        ],
+        "answer": 0,
+        "explanation": "예약자명은 under + 이름이 굳어진 표현입니다. booked under Lee도 같은 뜻."
+      },
+      {
+        "question": "2. (체크인) 직원이 'We'll place a deposit hold on your card.'라고 했다. 의미는?",
+        "options": [
+          "카드에 보증금 가승인을 걸어둔다",
+          "카드를 압수한다",
+          "숙박비를 두 번 청구한다"
+        ],
+        "answer": 0,
+        "explanation": "deposit hold=보증금 가승인. 체크아웃 후 자동 해제되며, 실제 청구가 아닙니다."
+      },
+      {
+        "question": "3. (요청) 오후 1시까지 늦은 체크아웃을 부탁하려 한다. 가장 자연스러운 것은?",
+        "options": [
+          "Could I get a late check-out, maybe until 1 p.m.?",
+          "You will give me 1 p.m. check-out.",
+          "Check-out is my freedom."
+        ],
+        "answer": 0,
+        "explanation": "Could I get ~, maybe ...? 처럼 여지를 두는 요청이 성공률이 높습니다."
+      },
+      {
+        "question": "4. (요청) 체크아웃 후 3시까지 짐 보관을 부탁하려 한다.\nCould you _______ my luggage until 3?",
+        "options": [
+          "keep",
+          "stay",
+          "hold on"
+        ],
+        "answer": 0,
+        "explanation": "keep(또는 store) my luggage가 표준. Could I leave my bags here until 3?도 같은 뜻입니다."
+      },
+      {
+        "question": "5. (문제) 에어컨이 고장났다. 프런트에 전화로 알리는 표현은?",
+        "options": [
+          "The air conditioning isn't working.",
+          "Air-con is dead body.",
+          "Cold machine no."
+        ],
+        "answer": 0,
+        "explanation": "시설 고장은 isn't working 패턴이 만능입니다."
+      },
+      {
+        "question": "6. (문제) 와이파이가 '자꾸 끊긴다'를 표현하면?\nThe Wi-Fi _______ disconnecting.",
+        "options": [
+          "keeps",
+          "always is",
+          "does"
+        ],
+        "answer": 0,
+        "explanation": "keep + ~ing = 반복되는 문제. keeps dropping도 같은 뜻으로 자주 씁니다."
+      },
+      {
+        "question": "7. (문제) 온수가 안 나온다.\n_______ no hot water.",
+        "options": [
+          "There's",
+          "It's",
+          "Here's"
+        ],
+        "answer": 0,
+        "explanation": "부재(없음)는 There's no ~ 패턴. It's no hot water는 비문입니다."
+      },
+      {
+        "question": "8. (문제) 수리 기사를 보내 달라고 요청하려 한다.\nCould you send someone to _______?",
+        "options": [
+          "take a look",
+          "take a photo",
+          "look my room"
+        ],
+        "answer": 0,
+        "explanation": "take a look (at it) = 살펴보다. send someone to fix it도 가능합니다."
+      },
+      {
+        "question": "9. (방 변경) 옆방 소음 때문에 방을 바꾸고 싶다. 가장 효과적인 구성은?",
+        "options": [
+          "사실(소음) 설명 + Could I switch to another room? 요청",
+          "무조건 환불부터 요구",
+          "프런트에서 큰 소리로 항의"
+        ],
+        "answer": 0,
+        "explanation": "이유+요청의 2단 구성이 표준입니다. switch to another room이 '방 옮기기' 표현."
+      },
+      {
+        "question": "10. (방 변경) 금연실을 요청했는데 담배 냄새가 난다.\nI asked for a non-smoking room, but this one _______ smoke.",
+        "options": [
+          "smells of",
+          "smells to",
+          "is smelling at"
+        ],
+        "answer": 0,
+        "explanation": "smell of + 명사 = ~의 냄새가 나다. 예약 조건 불일치는 정당한 변경 사유입니다."
+      },
+      {
+        "question": "11. (체크아웃) 이해되지 않는 청구 항목을 확인하려 한다.",
+        "options": [
+          "What's this charge for?",
+          "Why money?",
+          "Explain your crime."
+        ],
+        "answer": 0,
+        "explanation": "What's this charge for?가 청구 확인의 표준 한 마디. 이어서 I didn't use the minibar처럼 사실을 말하면 됩니다."
+      },
+      {
+        "question": "12. (체크아웃) 영수증을 이메일로 받고 싶다.\nCould you _______ me the receipt?",
+        "options": [
+          "email",
+          "mail to",
+          "send at"
+        ],
+        "answer": 0,
+        "explanation": "email이 동사로 쓰입니다: email me the receipt. send it to my email도 가능."
+      },
+      {
+        "question": "13. (프런트) 모닝콜을 부탁하는 표현은?",
+        "options": [
+          "Could I get a wake-up call at 6?",
+          "Please scream at 6.",
+          "Morning call is needed by me at 6."
+        ],
+        "answer": 0,
+        "explanation": "wake-up call이 모닝콜의 올바른 영어 표현입니다(morning call은 콩글리시)."
+      },
+      {
+        "question": "14. (체크인) 직원이 'How many nights will you be staying?'이라 물었다. 3박이라면?",
+        "options": [
+          "Three nights.",
+          "Three sleeps.",
+          "Third night."
+        ],
+        "answer": 0,
+        "explanation": "숙박 일수는 night로 셉니다. For three nights, until Friday처럼 답하면 됩니다."
+      }
+    ]
+  }
+]

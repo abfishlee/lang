@@ -1,0 +1,150 @@
+[
+  {
+    "id": "business_email",
+    "level": "advanced",
+    "title": "26과목: 비즈니스 이메일 영어 - 정중함의 공식",
+    "explanation": "<div class=\"explanation-block\">\n    <p>이메일은 표정과 말투가 없는 채널이라 <strong>표현의 온도</strong>가 전부입니다. 다행히 영어 비즈니스 이메일은 인사 → 목적 → 본문 → 요청 → 마무리의 5단 구조와 장면별 고정 문구가 있어, '작문'이 아니라 <strong>'조립'</strong>에 가깝습니다.</p>\n\n    <h3>1. 시작: 목적을 첫 두 줄에</h3>\n    <div class=\"example-box\">\n      <p><strong>I hope this email finds you well.</strong> 잘 지내시리라 믿습니다. (안전한 첫인사)<br>\n      <strong>I'm writing to inquire about your API pricing.</strong> API 가격 문의차 메일드립니다.<br>\n      <strong>I'm reaching out regarding the delivery schedule.</strong> 납기 일정 관련해 연락드립니다.</p>\n      <p><strong>핵심:</strong> 목적 문장은 <strong>I'm writing to + 동사 / regarding + 명사</strong>. 서론이 길면 읽히지 않습니다.</p>\n    </div>\n\n    <h3>2. 요청: 부담의 크기에 따라 표현을 고른다</h3>\n    <div class=\"example-box\">\n      <p>가벼움 → <strong>Could you send me the updated file?</strong><br>\n      보통 → <strong>Would you mind reviewing the draft by Friday?</strong><br>\n      무거움 → <strong>I would appreciate it if you could share the report by EOD.</strong></p>\n      <p><strong>주의:</strong> Would you mind ~ing?에 '해주겠다'는 대답은 <strong>Not at all / Of course not</strong>(꺼리지 않는다)입니다. Yes라고 하면 '싫다'는 뜻이 되는 함정!</p>\n    </div>\n\n    <h3>3. 첨부·회신·참조: 이메일 동사 세트</h3>\n    <div class=\"example-box\">\n      <p><strong>Please find attached the quarterly report.</strong> 분기 보고서를 첨부합니다.<br>\n      <strong>I've cc'd our manager on this email.</strong> 매니저님을 참조에 넣었습니다.<br>\n      <strong>Please see my comments inline below.</strong> 아래 본문 중간중간 코멘트를 달았습니다.<br>\n      <strong>Just following up on my previous email.</strong> 지난 메일 관련 후속 확인차 연락드립니다.</p>\n      <p><strong>활용 팁:</strong> 재촉은 <strong>Just following up / a gentle reminder</strong>가 표준 완곡 표현 — Why didn't you reply? 는 절대 금물.</p>\n    </div>\n\n    <h3>4. 사과와 거절: 부드럽게, 그러나 명확하게</h3>\n    <div class=\"example-box\">\n      <p><strong>I apologize for the delay in my response.</strong> 답장이 늦어 죄송합니다.<br>\n      <strong>Unfortunately, we're unable to meet that deadline.</strong> 아쉽지만 그 기한은 맞추기 어렵습니다.<br>\n      <strong>I'm afraid Thursday doesn't work for me. Would Friday morning work instead?</strong> 목요일은 어렵고, 금요일 오전은 어떠세요?</p>\n      <p><strong>핵심:</strong> 거절은 <strong>Unfortunately / I'm afraid</strong>로 완충하고 <strong>대안을 반드시 붙입니다</strong>. 대안 없는 거절은 무성의하게 읽힙니다.</p>\n    </div>\n\n    <h3>5. 마무리와 서명</h3>\n    <div class=\"example-box\">\n      <p><strong>Please let me know if you have any questions.</strong> 문의사항 있으시면 알려주세요.<br>\n      <strong>I look forward to hearing from you.</strong> 회신 기다리겠습니다.<br>\n      <strong>Best regards, / Kind regards,</strong> (표준 맺음말)</p>\n      <p><strong>주의:</strong> look forward to 뒤에는 <strong>동명사(~ing)</strong>가 옵니다: hearing (O) / hear (X). to가 전치사이기 때문 — 시험과 실무 모두의 단골 함정.</p>\n    </div>\n  </div>",
+    "quiz": [
+      {
+        "question": "1. (메일 목적) 가격 문의 메일의 목적 문장으로 가장 적절한 것은?\nI'm writing _______ about your API pricing.",
+        "options": [
+          "to inquire",
+          "for inquire",
+          "that inquiring"
+        ],
+        "answer": 0,
+        "explanation": "I'm writing to + 동사원형이 목적 제시의 표준 골격입니다."
+      },
+      {
+        "question": "2. (첨부) 보고서를 첨부했다고 알리는 표준 문구는?",
+        "options": [
+          "Please find attached the quarterly report.",
+          "Report is in the box below.",
+          "I put file. Check."
+        ],
+        "answer": 0,
+        "explanation": "Please find attached ~ / I've attached ~ 가 첨부 안내의 정석입니다."
+      },
+      {
+        "question": "3. (요청·무거움) 금일 중 보고서 공유를 정중하게 요청하려 한다.\nI would _______ it if you could share the report by EOD.",
+        "options": [
+          "appreciate",
+          "thank",
+          "apprehend"
+        ],
+        "answer": 0,
+        "explanation": "I would appreciate it if you could ~ 가 가장 격식 있는 요청 공식. EOD=end of day."
+      },
+      {
+        "question": "4. 'Would you mind reviewing the draft?'에 '기꺼이 하겠다'는 대답은?",
+        "options": [
+          "Not at all.",
+          "Yes, I mind.",
+          "Never do it."
+        ],
+        "answer": 0,
+        "explanation": "mind=꺼리다. 승낙은 Not at all / Of course not(전혀 꺼리지 않아요). Yes는 거절이 되는 함정!"
+      },
+      {
+        "question": "5. (참조) 매니저를 참조에 넣었다고 알리려 한다.\nI've _______ our manager on this email.",
+        "options": [
+          "cc'd",
+          "referenced",
+          "joined"
+        ],
+        "answer": 0,
+        "explanation": "cc가 동사로 쓰입니다: I've cc'd ~. 숨은 참조는 bcc."
+      },
+      {
+        "question": "6. (재촉) 답장이 없는 상대에게 정중하게 후속 확인하는 표현은?",
+        "options": [
+          "Just following up on my previous email.",
+          "Why didn't you reply to me?",
+          "This is your last chance to answer."
+        ],
+        "answer": 0,
+        "explanation": "Just following up / a gentle reminder가 표준 완곡 재촉. 추궁형 표현은 관계를 해칩니다."
+      },
+      {
+        "question": "7. (사과) 답장이 늦은 것을 사과하려 한다.\nI apologize for the _______ in my response.",
+        "options": [
+          "delay",
+          "late",
+          "slowness time"
+        ],
+        "answer": 0,
+        "explanation": "apologize for the delay가 고정 표현. Sorry for the late reply는 캐주얼 버전."
+      },
+      {
+        "question": "8. (거절) 기한을 맞출 수 없음을 완곡하게 알리는 표현은?",
+        "options": [
+          "Unfortunately, we're unable to meet that deadline.",
+          "We refuse the deadline.",
+          "Deadline is impossible dream."
+        ],
+        "answer": 0,
+        "explanation": "Unfortunately + be unable to가 격식 있는 거절 완충. 이어서 대안(We could deliver by ~)을 제시해야 합니다."
+      },
+      {
+        "question": "9. (일정 조율) 목요일이 안 되어 금요일 오전을 역제안하려 한다.\nI'm afraid Thursday doesn't work for me. Would Friday morning _______ instead?",
+        "options": [
+          "work",
+          "walk",
+          "time"
+        ],
+        "answer": 0,
+        "explanation": "work = (일정이) 가능하다. Does Monday work for you?처럼 일정 조율의 핵심 동사입니다."
+      },
+      {
+        "question": "10. (마무리) '회신 기다리겠습니다'의 올바른 형태는?",
+        "options": [
+          "I look forward to hearing from you.",
+          "I look forward to hear from you.",
+          "I looking forward hear you."
+        ],
+        "answer": 0,
+        "explanation": "look forward to의 to는 전치사 → 뒤에 동명사(hearing). 시험·실무 공통 최다 빈출 함정."
+      },
+      {
+        "question": "11. (인라인 답변) 본문 중간중간에 코멘트를 달았음을 알리는 표현은?",
+        "options": [
+          "Please see my comments inline below.",
+          "My words are hiding in your words.",
+          "Comments are somewhere."
+        ],
+        "answer": 0,
+        "explanation": "inline = 원문 사이사이에. 회신 검토 메일에서 매우 자주 쓰는 실무 표현입니다."
+      },
+      {
+        "question": "12. (마무리 인사) 격식을 갖춘 맺음말로 가장 표준적인 것은?",
+        "options": [
+          "Best regards,",
+          "Bye bye,",
+          "Your customer forever,"
+        ],
+        "answer": 0,
+        "explanation": "Best regards / Kind regards가 비즈니스 표준. Sincerely는 좀 더 격식(첫 거래·공식 문서)."
+      },
+      {
+        "question": "13. (회의 제안) 다음 주 화요일 30분 통화를 제안하려 한다. 가장 자연스러운 것은?",
+        "options": [
+          "Would you be available for a quick call next Tuesday?",
+          "You will call me Tuesday.",
+          "Tuesday. Call. 30 minutes."
+        ],
+        "answer": 0,
+        "explanation": "Would you be available for ~?가 일정 제안의 표준 정중 패턴입니다."
+      },
+      {
+        "question": "14. (감사) 빠른 회신에 감사를 표하는 첫 문장은?",
+        "options": [
+          "Thank you for your prompt reply.",
+          "Your speed is acceptable.",
+          "Fast answer. Good."
+        ],
+        "answer": 0,
+        "explanation": "prompt reply = 신속한 회신. Thank you for getting back to me so quickly.도 같은 뜻입니다."
+      }
+    ]
+  }
+]
