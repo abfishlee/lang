@@ -6,64 +6,105 @@
     "quiz": [
       {
         "question": "1. (내일 계획) 내일 비가 오면 박물관에 갈 겁니다.\nIf it _______ tomorrow, we _______ visit a museum.",
-        "options": ["rains / will", "will rain / will", "rained / would"],
+        "options": [
+          "rains / will",
+          "will rain / will",
+          "rained / would"
+        ],
         "answer": 0,
         "explanation": "현실적인 미래 조건은 If + 현재형, will + 동사원형입니다."
       },
       {
         "question": "2. (조기 체크인) 방이 준비되어 있으면 일찍 체크인할 수 있을까요?\nIf the room _______ ready, can I check in early?",
-        "options": ["is", "will be", "were"],
+        "options": [
+          "is",
+          "will be",
+          "were"
+        ],
         "answer": 0,
         "explanation": "If절에서는 미래 의미라도 현재형 is를 씁니다."
       },
       {
         "question": "3. (상상) 시간이 더 있다면 시카고도 방문할 텐데요.\nIf I _______ more time, I _______ visit Chicago too.",
-        "options": ["have / will", "had / would", "had had / would have"],
+        "options": [
+          "have / will",
+          "had / would",
+          "had had / would have"
+        ],
         "answer": 1,
         "explanation": "현재와 다른 상상은 If + 과거형, would + 동사원형입니다."
       },
       {
         "question": "4. (충고) 제가 당신이라면 택시를 탈 것 같습니다.\nIf I _______ you, I would take a taxi.",
-        "options": ["am", "was", "were"],
+        "options": [
+          "am",
+          "was",
+          "were"
+        ],
         "answer": 2,
         "explanation": "가정법에서 If I were you가 자연스럽고 표준적인 표현입니다."
       },
       {
         "question": "5. (후회) 주소를 확인했더라면 길을 잃지 않았을 텐데요.\nIf I _______ the address, I wouldn't have gotten lost.",
-        "options": ["checked", "had checked", "check"],
+        "options": [
+          "checked",
+          "had checked",
+          "check"
+        ],
         "answer": 1,
         "explanation": "과거에 하지 못한 일을 후회할 때는 If + had p.p를 씁니다."
       },
       {
         "question": "6. (일정 변경) 일정을 변경할 수 있을까요?\n_______ it be possible to reschedule?",
-        "options": ["Would", "Will", "Did"],
+        "options": [
+          "Would",
+          "Will",
+          "Did"
+        ],
         "answer": 0,
         "explanation": "Would it be possible to...?는 매우 공손한 요청 표현입니다."
       },
       {
         "question": "7. (비즈니스 요청) 오늘 파일을 보내주시면 도움이 되겠습니다.\nIt would be helpful if you _______ send the file today.",
-        "options": ["can", "could", "will"],
+        "options": [
+          "can",
+          "could",
+          "will"
+        ],
         "answer": 1,
         "explanation": "if you could...는 정중한 요청에 자주 쓰입니다."
       },
       {
         "question": "8. (현재 아쉬움) 영어를 더 유창하게 할 수 있으면 좋을 텐데요.\nI wish I _______ speak English more fluently.",
-        "options": ["can", "could", "will"],
+        "options": [
+          "can",
+          "could",
+          "will"
+        ],
         "answer": 1,
         "explanation": "현재 능력에 대한 아쉬움은 I wish I could...를 씁니다."
       },
       {
         "question": "9. (과거 후회) 재킷을 가져왔더라면 좋았을 텐데요.\nI wish I _______ a jacket.",
-        "options": ["brought", "had brought", "bring"],
+        "options": [
+          "brought",
+          "had brought",
+          "bring"
+        ],
         "answer": 1,
         "explanation": "과거에 하지 않은 일에 대한 후회는 I wish + had p.p입니다."
       },
       {
         "question": "10. (걱정) 막차를 놓치면 어떡하죠?\n_______ we miss the last train?",
-        "options": ["What if", "Even if", "As if"],
+        "options": [
+          "What if",
+          "Even if",
+          "As if"
+        ],
         "answer": 0,
         "explanation": "혹시 ~하면 어떡하지?는 What if...?로 말합니다."
       }
-    ]
+    ],
+    "level": "intermediate"
   }
 ]

@@ -6,64 +6,105 @@
     "quiz": [
       {
         "question": "1. (카페에서) 카드 받으세요?\n_______ you take cards?",
-        "options": ["Are", "Do", "Is"],
+        "options": [
+          "Are",
+          "Do",
+          "Is"
+        ],
         "answer": 1,
         "explanation": "take cards는 일반동사 표현이므로 질문은 Do you로 시작합니다. Are you는 상태를 물을 때 씁니다."
       },
       {
         "question": "2. (회의장 입구에서) 저는 회의 때문에 왔습니다.\nI _______ here for a meeting.",
-        "options": ["am", "do", "have"],
+        "options": [
+          "am",
+          "do",
+          "have"
+        ],
         "answer": 0,
         "explanation": "현재 위치와 방문 목적을 말하는 상태 문장이므로 be동사 am이 필요합니다."
       },
       {
         "question": "3. (기차역에서) 이 기차가 시내로 가나요?\n_______ this train go downtown?",
-        "options": ["Does", "Is", "Are"],
+        "options": [
+          "Does",
+          "Is",
+          "Are"
+        ],
         "answer": 0,
         "explanation": "this train은 3인칭 단수이고 go는 일반동사입니다. 그래서 Does this train go...?가 맞습니다."
       },
       {
         "question": "4. (식당에서) 이 자리 주인이 있나요?\n_______ this seat taken?",
-        "options": ["Do", "Is", "Does"],
+        "options": [
+          "Do",
+          "Is",
+          "Does"
+        ],
         "answer": 1,
         "explanation": "taken은 자리의 상태를 나타내므로 Is this seat taken?이라고 묻습니다."
       },
       {
         "question": "5. (점원에게) 다시 한 번 말씀해 주시겠어요?\nCould you _______ that again, please?",
-        "options": ["say", "tell", "speak"],
+        "options": [
+          "say",
+          "tell",
+          "speak"
+        ],
         "answer": 0,
         "explanation": "'그 말'을 다시 말해달라는 뜻이므로 say that again이 가장 자연스럽습니다."
       },
       {
         "question": "6. (카페에서 포장 요청) 이거 포장해 주실 수 있나요?\nCould I get this _______ go, please?",
-        "options": ["to", "for", "on"],
+        "options": [
+          "to",
+          "for",
+          "on"
+        ],
         "answer": 0,
         "explanation": "미국에서 포장은 to go라고 합니다. For here or to go?라는 질문도 자주 듣습니다."
       },
       {
         "question": "7. (도움 요청) 예약 관련해서 도움이 필요합니다.\nI need help _______ my reservation.",
-        "options": ["with", "to", "for"],
+        "options": [
+          "with",
+          "to",
+          "for"
+        ],
         "answer": 0,
         "explanation": "'~와 관련해서 도움이 필요하다'는 need help with ~가 자연스럽습니다."
       },
       {
         "question": "8. (매장 앞에서) 오늘 영업하시나요?\n_______ you open today?",
-        "options": ["Do", "Are", "Does"],
+        "options": [
+          "Do",
+          "Are",
+          "Does"
+        ],
         "answer": 1,
         "explanation": "open이 '열려 있는' 상태를 말하므로 Are you open today?가 맞습니다."
       },
       {
         "question": "9. (입국 심사에서) 저는 관광 때문에 왔습니다.\nI am here _______ tourism.",
-        "options": ["for", "to", "at"],
+        "options": [
+          "for",
+          "to",
+          "at"
+        ],
         "answer": 0,
         "explanation": "방문 목적을 말할 때는 be here for + 목적을 씁니다."
       },
       {
         "question": "10. (정중한 요청) 물 좀 받을 수 있을까요?\n_______ I get some water, please?",
-        "options": ["Could", "Must", "Should"],
+        "options": [
+          "Could",
+          "Must",
+          "Should"
+        ],
         "answer": 0,
         "explanation": "Could I get...?은 카페, 식당, 호텔에서 매우 안전하고 공손한 요청 패턴입니다."
       }
-    ]
+    ],
+    "level": "basic"
   }
 ]

@@ -1,0 +1,130 @@
+[
+  {
+    "id": "numbers_time_money",
+    "level": "basic",
+    "title": "21과목: 숫자·시간·돈 말하기 - 여행 생존의 기본기",
+    "explanation": "<div class=\"explanation-block\">\n    <p>여행에서 가장 많이 오가는 정보는 결국 <strong>숫자, 시간, 가격</strong>입니다. 문법이 완벽해도 숫자를 못 알아들으면 계산대·공항·전화 예약에서 바로 막힙니다. 이 과목은 숫자를 '읽는 법'이 아니라 <strong>실전에서 말하고 알아듣는 법</strong>을 훈련합니다.</p>\n\n    <h3>1. 큰 숫자: 세 자리씩 끊어 말하기</h3>\n    <p><strong>핵심:</strong> 영어는 thousand(천), million(백만) 단위로 세 자리씩 끊습니다. 한국어의 '만' 단위가 없어서 헷갈리는 지점입니다.</p>\n    <div class=\"example-box\">\n      <p><strong>1,500</strong> = fifteen hundred 또는 one thousand five hundred<br>\n      <strong>23,000</strong> = twenty-three thousand<br>\n      <strong>$4.50</strong> = four fifty / four dollars fifty (cents)</p>\n      <p><strong>주의:</strong> 호텔 방 번호·항공편은 숫자를 하나씩 읽는 경우가 많습니다. <strong>Room 507</strong> = room five-oh-seven (0은 oh).</p>\n    </div>\n\n    <h3>2. 시간 말하기: past와 to</h3>\n    <p><strong>언제 쓰나:</strong> 디지털식(seven fifteen)이 가장 안전하지만, 원어민의 past/to 표현을 알아들어야 합니다.</p>\n    <div class=\"example-box\">\n      <p><strong>7:15</strong> = seven fifteen / a quarter past seven<br>\n      <strong>7:45</strong> = seven forty-five / a quarter to eight<br>\n      <strong>7:30</strong> = seven thirty / half past seven</p>\n      <p><strong>활용 팁:</strong> 예약 확인 전화에서 <strong>Your table is at a quarter to eight.</strong>을 못 알아들으면 30분 늦습니다. to가 나오면 '다음 시각 기준으로 앞'이라고 기억하세요.</p>\n    </div>\n\n    <h3>3. 가격과 계산대 표현</h3>\n    <div class=\"example-box\">\n      <p><strong>That'll be $23.75.</strong> 23달러 75센트입니다.<br>\n      <strong>Do you take credit cards?</strong> 카드 되나요?<br>\n      <strong>Keep the change.</strong> 잔돈은 가지세요.<br>\n      <strong>Could I get a receipt?</strong> 영수증 주시겠어요?</p>\n      <p><strong>주의:</strong> 미국은 표시 가격에 세금(tax)이 빠져 있고, 식당은 팁(15~20%)이 관행입니다. <strong>Is tax included?</strong>로 확인할 수 있습니다.</p>\n    </div>\n\n    <h3>4. 날짜와 서수</h3>\n    <div class=\"example-box\">\n      <p><strong>July 7th</strong> = July (the) seventh — 날짜는 서수로 읽습니다.<br>\n      <strong>I'm leaving on the 21st.</strong> 21일에 떠납니다.<br>\n      <strong>My flight is on Tuesday, March 3rd.</strong></p>\n      <p><strong>주의:</strong> 미국식 표기 3/7은 3월 7일(month/day)입니다. 한국식(일/월)과 반대라 예약 확인 시 반드시 월 이름으로 다시 말하는 것이 안전합니다.</p>\n    </div>\n\n    <h3>5. 전화번호·확인 코드 읽기</h3>\n    <div class=\"example-box\">\n      <p><strong>555-0132</strong> = five five five, oh one three two<br>\n      <strong>Confirmation code B7K2</strong> = B as in Boston, seven, K as in King, two</p>\n      <p><strong>활용 팁:</strong> 알파벳 확인은 <strong>as in</strong> 패턴이 만능입니다. 이름 스펠링을 불러줄 때도 그대로 씁니다.</p>\n    </div>\n  </div>",
+    "quiz": [
+      {
+        "question": "1. (계산대에서) 점원이 'That'll be twenty-three seventy-five.'라고 했다. 금액은?",
+        "options": [
+          "$23.75",
+          "$2,375",
+          "$23,075"
+        ],
+        "answer": 0,
+        "explanation": "가격에서 'twenty-three seventy-five'는 23달러 75센트를 뜻하는 관용적 읽기입니다."
+      },
+      {
+        "question": "2. (호텔에서) 방 번호 507을 알려줄 때 가장 자연스러운 읽기는?\nYour room is _______.",
+        "options": [
+          "five hundred seven",
+          "five-oh-seven",
+          "fifty-seven"
+        ],
+        "answer": 1,
+        "explanation": "방 번호·항공편 등 식별 번호는 한 자리씩 읽고 0은 oh로 읽는 것이 일반적입니다."
+      },
+      {
+        "question": "3. 'a quarter to eight'은 몇 시인가?",
+        "options": [
+          "8:15",
+          "7:45",
+          "8:45"
+        ],
+        "answer": 1,
+        "explanation": "to는 '다음 시각까지 남은 시간'입니다. 8시가 되기 15분 전 = 7:45."
+      },
+      {
+        "question": "4. (식당 예약) 'half past seven'에 오라고 했다. 도착 시각은?",
+        "options": [
+          "7:30",
+          "6:30",
+          "7:50"
+        ],
+        "answer": 0,
+        "explanation": "half past seven = 7시에서 30분 지난 시각 = 7:30입니다."
+      },
+      {
+        "question": "5. 23,000을 영어로 읽으면?",
+        "options": [
+          "two three thousand",
+          "twenty-three thousand",
+          "two ten thousand three thousand"
+        ],
+        "answer": 1,
+        "explanation": "영어는 세 자리 단위로 끊습니다. 23,000 = twenty-three thousand. 한국어 '만' 단위를 직역하면 안 됩니다."
+      },
+      {
+        "question": "6. (쇼핑) 잔돈을 사양하며 팁으로 주고 싶다.\n_______ the change.",
+        "options": [
+          "Keep",
+          "Take",
+          "Stay"
+        ],
+        "answer": 0,
+        "explanation": "Keep the change.가 '잔돈은 가지세요'라는 관용 표현입니다."
+      },
+      {
+        "question": "7. (카페에서) 카드 결제가 되는지 묻고 싶다.\nDo you _______ credit cards?",
+        "options": [
+          "take",
+          "bring",
+          "get"
+        ],
+        "answer": 0,
+        "explanation": "take (accept) credit cards가 '카드를 받다'의 표준 표현입니다."
+      },
+      {
+        "question": "8. 미국식 날짜 표기 '3/7'이 의미하는 것은?",
+        "options": [
+          "7월 3일",
+          "3월 7일",
+          "3월 17일"
+        ],
+        "answer": 1,
+        "explanation": "미국식은 month/day 순서입니다. 3/7 = March 7th. 예약 확인 시 월 이름으로 다시 말하는 것이 안전합니다."
+      },
+      {
+        "question": "9. (입국 서류) 7월 21일에 출국한다.\nI'm leaving on July _______.",
+        "options": [
+          "twenty-one",
+          "the twenty-first",
+          "twenty-first day"
+        ],
+        "answer": 1,
+        "explanation": "날짜는 서수로 읽습니다. July the twenty-first (표기: July 21st)."
+      },
+      {
+        "question": "10. (전화 예약) 확인 코드 'B7K2'를 또박또박 불러주는 가장 안전한 방법은?",
+        "options": [
+          "B seven K two라고 빠르게 반복한다",
+          "B as in Boston, seven, K as in King, two",
+          "코드를 문자로만 보내달라고 한다"
+        ],
+        "answer": 1,
+        "explanation": "'as in' 패턴으로 알파벳을 단어에 빗대어 말하는 것이 전화 소음 속에서도 가장 확실합니다."
+      },
+      {
+        "question": "11. (레스토랑) 계산서에 세금이 포함됐는지 묻고 싶다.\nIs tax _______?",
+        "options": [
+          "included",
+          "containing",
+          "joined"
+        ],
+        "answer": 0,
+        "explanation": "Is tax included?가 표준 표현입니다. 미국은 표시가에 세금이 빠져 있는 경우가 대부분입니다."
+      },
+      {
+        "question": "12. 'fifteen hundred dollars'는 얼마인가?",
+        "options": [
+          "$150",
+          "$1,500",
+          "$15,000"
+        ],
+        "answer": 1,
+        "explanation": "hundred 단위 읽기: fifteen hundred = 1,500. 네 자리 숫자를 hundred로 읽는 관용에 익숙해져야 합니다."
+      }
+    ]
+  }
+]

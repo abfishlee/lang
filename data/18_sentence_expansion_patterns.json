@@ -6,64 +6,105 @@
     "quiz": [
       {
         "question": "1. (호텔에서) 와이파이가 안 돼서 방을 바꿔야 합니다.\nI need to change rooms _______ the Wi-Fi isn't working.",
-        "options": ["because", "because of", "to"],
+        "options": [
+          "because",
+          "because of",
+          "to"
+        ],
         "answer": 0,
         "explanation": "뒤에 the Wi-Fi isn't working이라는 완전한 문장이 오므로 because를 씁니다."
       },
       {
         "question": "2. (교통 지연) 교통 체증 때문에 늦었습니다.\nWe were late _______ traffic.",
-        "options": ["because", "because of", "so"],
+        "options": [
+          "because",
+          "because of",
+          "so"
+        ],
         "answer": 1,
         "explanation": "traffic은 명사이므로 because of traffic이 자연스럽습니다."
       },
       {
         "question": "3. (입국 심사) 회의에 참석하러 왔습니다.\nI'm here _______ attend a meeting.",
-        "options": ["for", "to", "because"],
+        "options": [
+          "for",
+          "to",
+          "because"
+        ],
         "answer": 1,
         "explanation": "목적을 말할 때는 to + 동사원형을 씁니다. to attend가 맞습니다."
       },
       {
         "question": "4. (업무 요청) 주소를 확인해 주셔야 합니다.\nI need you _______ the address.",
-        "options": ["confirm", "to confirm", "confirming"],
+        "options": [
+          "confirm",
+          "to confirm",
+          "confirming"
+        ],
         "answer": 1,
         "explanation": "need + 사람 + to 동사 구조입니다. I need you to confirm...이 맞습니다."
       },
       {
         "question": "5. (호텔 프런트) 프런트에 택시를 불러달라고 요청했습니다.\nI asked the front desk _______ a taxi.",
-        "options": ["to call", "calling", "called"],
+        "options": [
+          "to call",
+          "calling",
+          "called"
+        ],
         "answer": 0,
         "explanation": "ask + 사람/대상 + to 동사 구조이므로 to call이 맞습니다."
       },
       {
         "question": "6. (비즈니스 확인) 회의가 3시인지 확인해 주실 수 있나요?\nCan you confirm _______ the meeting is at 3?",
-        "options": ["that", "to", "because"],
+        "options": [
+          "that",
+          "to",
+          "because"
+        ],
         "answer": 0,
         "explanation": "확인할 내용을 문장으로 붙일 때 that + 문장 구조를 씁니다."
       },
       {
         "question": "7. (호텔 조식) 조식이 포함되어 있는지 확인해 주실 수 있나요?\nCould you check if breakfast _______ included?",
-        "options": ["is", "does", "be"],
+        "options": [
+          "is",
+          "does",
+          "be"
+        ],
         "answer": 0,
         "explanation": "간접질문에서는 if breakfast is included처럼 평서문 어순을 씁니다."
       },
       {
         "question": "8. (좌석 변경) 좌석을 바꿀 수 있는지 알고 싶습니다.\nI want to know if I _______ change my seat.",
-        "options": ["can", "am", "do"],
+        "options": [
+          "can",
+          "am",
+          "do"
+        ],
         "answer": 0,
         "explanation": "가능 여부를 말하므로 can change my seat가 자연스럽습니다."
       },
       {
         "question": "9. (공손한 위치 질문) 화장실이 어디인지 알려주실 수 있나요?\nCould you tell me where the restroom _______?",
-        "options": ["is", "does", "is it"],
+        "options": [
+          "is",
+          "does",
+          "is it"
+        ],
         "answer": 0,
         "explanation": "간접질문은 where the restroom is처럼 평서문 어순을 씁니다."
       },
       {
         "question": "10. (비즈니스 일정) 화요일이 괜찮으신지 알려주실 수 있나요?\nCould you let me know _______ Tuesday works for you?",
-        "options": ["whether", "because", "to"],
+        "options": [
+          "whether",
+          "because",
+          "to"
+        ],
         "answer": 0,
         "explanation": "가능 여부나 선택 여부를 확인할 때 whether 또는 if를 쓸 수 있습니다."
       }
-    ]
+    ],
+    "level": "advanced"
   }
 ]

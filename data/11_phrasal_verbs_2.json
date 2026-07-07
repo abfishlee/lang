@@ -6,64 +6,105 @@
     "quiz": [
       {
         "question": "1. (아침 루틴) 6시에 깼지만 7시에 일어났습니다.\nI woke up at 6, but I didn't _______ until 7.",
-        "options": ["get up", "sleep in", "stay up"],
+        "options": [
+          "get up",
+          "sleep in",
+          "stay up"
+        ],
         "answer": 0,
         "explanation": "잠에서 깨는 것은 wake up, 침대에서 일어나는 것은 get up입니다."
       },
       {
         "question": "2. (휴일) 토요일이라 늦잠을 잤습니다.\nI _______ because it was Saturday.",
-        "options": ["slept in", "stayed up", "woke up"],
+        "options": [
+          "slept in",
+          "stayed up",
+          "woke up"
+        ],
         "answer": 0,
         "explanation": "일부러 늦잠 자다는 sleep in입니다."
       },
       {
         "question": "3. (회의 준비) 회의 준비 때문에 늦게까지 깨어 있었습니다.\nI _______ late preparing for the meeting.",
-        "options": ["got up", "slept in", "stayed up"],
+        "options": [
+          "got up",
+          "slept in",
+          "stayed up"
+        ],
         "answer": 2,
         "explanation": "늦게까지 안 자고 깨어 있다는 stay up입니다."
       },
       {
         "question": "4. (호텔) 샴푸가 다 떨어졌습니다.\nWe've _______ shampoo.",
-        "options": ["run out of", "put on", "worked out"],
+        "options": [
+          "run out of",
+          "put on",
+          "worked out"
+        ],
         "answer": 0,
         "explanation": "물건이 다 떨어지다는 run out of입니다."
       },
       {
         "question": "5. (회의) 한 가지 이슈를 꺼내고 싶습니다.\nI'd like to _______ one issue.",
-        "options": ["bring up", "speak up", "sell out"],
+        "options": [
+          "bring up",
+          "speak up",
+          "sell out"
+        ],
         "answer": 0,
         "explanation": "화제나 이슈를 꺼내다는 bring up입니다."
       },
       {
         "question": "6. (잘 안 들릴 때) 조금만 크게 말씀해 주실 수 있나요?\nCan you _______ a little?",
-        "options": ["sum up", "speak up", "think over"],
+        "options": [
+          "sum up",
+          "speak up",
+          "think over"
+        ],
         "answer": 1,
         "explanation": "더 크게 말하다는 speak up입니다."
       },
       {
         "question": "7. (회의 마무리) 논의한 내용을 요약해 보겠습니다.\nLet me _______ what we discussed.",
-        "options": ["sum up", "blurt out", "chip in"],
+        "options": [
+          "sum up",
+          "blurt out",
+          "chip in"
+        ],
         "answer": 0,
         "explanation": "요약하다는 sum up입니다."
       },
       {
         "question": "8. (쇼핑) 사기 전에 가격을 비교해 보고 싶습니다.\nI want to _______ before I buy it.",
-        "options": ["shop around", "ring up", "pay back"],
+        "options": [
+          "shop around",
+          "ring up",
+          "pay back"
+        ],
         "answer": 0,
         "explanation": "여기저기 가격을 비교하다는 shop around입니다."
       },
       {
         "question": "9. (계산대) 이거 계산해 주실 수 있나요?\nCan you _______ this _______ for me?",
-        "options": ["ring / up", "pay / off", "chip / in"],
+        "options": [
+          "ring / up",
+          "pay / off",
+          "chip / in"
+        ],
         "answer": 0,
         "explanation": "계산대에서 계산 처리하다는 ring up입니다."
       },
       {
         "question": "10. (학습 동기) 모든 연습이 결실을 맺었습니다.\nAll the practice _______.",
-        "options": ["paid back", "paid off", "sold out"],
+        "options": [
+          "paid back",
+          "paid off",
+          "sold out"
+        ],
         "answer": 1,
         "explanation": "노력이 성과를 내다는 pay off입니다."
       }
-    ]
+    ],
+    "level": "advanced"
   }
 ]

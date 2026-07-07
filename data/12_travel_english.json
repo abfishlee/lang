@@ -6,64 +6,105 @@
     "quiz": [
       {
         "question": "1. (호텔 체크인) Kim 이름으로 예약했습니다.\nI have a reservation _______ the name Kim.",
-        "options": ["under", "below", "with"],
+        "options": [
+          "under",
+          "below",
+          "with"
+        ],
         "answer": 0,
         "explanation": "예약자 이름은 under the name Kim이라고 말합니다."
       },
       {
         "question": "2. (호텔 요청) 가능하면 조용한 방을 받을 수 있을까요?\nCould I get a _______ room if possible?",
-        "options": ["quiet", "quite", "quit"],
+        "options": [
+          "quiet",
+          "quite",
+          "quit"
+        ],
         "answer": 0,
         "explanation": "조용한 방은 a quiet room입니다."
       },
       {
         "question": "3. (호텔 문제) 방 키가 작동하지 않습니다.\nThe room key doesn't _______.",
-        "options": ["work", "move", "do"],
+        "options": [
+          "work",
+          "move",
+          "do"
+        ],
         "answer": 0,
         "explanation": "기계/카드/와이파이가 작동하지 않을 때 doesn't work를 씁니다."
       },
       {
         "question": "4. (소음 컴플레인) 옆 방 사람들이 너무 시끄럽습니다.\nThe people next door are making too much _______.",
-        "options": ["noise", "voice", "sound"],
+        "options": [
+          "noise",
+          "voice",
+          "sound"
+        ],
         "answer": 0,
         "explanation": "불쾌하거나 방해되는 소음은 noise입니다."
       },
       {
         "question": "5. (식당) 제가 견과류 알레르기가 있습니다.\nI'm _______ to nuts.",
-        "options": ["allergic", "sick", "hateful"],
+        "options": [
+          "allergic",
+          "sick",
+          "hateful"
+        ],
         "answer": 0,
         "explanation": "~에 알레르기가 있다는 be allergic to ~입니다."
       },
       {
         "question": "6. (계산) 계산서를 나눌 수 있을까요?\nCan we _______ the bill?",
-        "options": ["split", "cut", "separate to"],
+        "options": [
+          "split",
+          "cut",
+          "separate to"
+        ],
         "answer": 0,
         "explanation": "계산서를 나누다는 split the bill입니다."
       },
       {
         "question": "7. (쇼핑) 이거 입어봐도 되나요?\nCan I _______ this on?",
-        "options": ["try", "wear", "test"],
+        "options": [
+          "try",
+          "wear",
+          "test"
+        ],
         "answer": 0,
         "explanation": "옷을 입어보다/신어보다 는 try on입니다."
       },
       {
         "question": "8. (환불) 전액 환불 받을 수 있을까요?\nCan I get a full _______?",
-        "options": ["refund", "return", "receipt"],
+        "options": [
+          "refund",
+          "return",
+          "receipt"
+        ],
         "answer": 0,
         "explanation": "환불금은 refund입니다. return은 반품하다입니다."
       },
       {
         "question": "9. (약국) 속이 메스꺼워요.\nI feel _______.",
-        "options": ["nauseous", "hungry", "crowded"],
+        "options": [
+          "nauseous",
+          "hungry",
+          "crowded"
+        ],
         "answer": 0,
         "explanation": "메스꺼운 상태는 nauseous입니다."
       },
       {
         "question": "10. (경찰서) 경찰 신고서를 작성하고 싶습니다.\nI'd like to file a police _______.",
-        "options": ["report", "paper", "card"],
+        "options": [
+          "report",
+          "paper",
+          "card"
+        ],
         "answer": 0,
         "explanation": "경찰 신고서는 police report이고, 신고서를 작성하다는 file a police report입니다."
       }
-    ]
+    ],
+    "level": "intermediate"
   }
 ]

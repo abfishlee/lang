@@ -6,64 +6,105 @@
     "quiz": [
       {
         "question": "1. (경찰서) 제 지갑을 도난당했습니다.\nMy wallet _______.",
-        "options": ["stole", "was stolen", "is stealing"],
+        "options": [
+          "stole",
+          "was stolen",
+          "is stealing"
+        ],
         "answer": 1,
         "explanation": "지갑이 도난당한 피해 사실을 말하므로 was stolen이 맞습니다."
       },
       {
         "question": "2. (항공 안내) 고객님의 항공편이 지연되었습니다.\nYour flight has been _______.",
-        "options": ["delay", "delayed", "delaying"],
+        "options": [
+          "delay",
+          "delayed",
+          "delaying"
+        ],
         "answer": 1,
         "explanation": "현재완료 수동태 has been + p.p 형태이므로 delayed가 필요합니다."
       },
       {
         "question": "3. (호텔) 조식은 7시부터 10시까지 제공됩니다.\nBreakfast _______ from 7 to 10.",
-        "options": ["serves", "is served", "served"],
+        "options": [
+          "serves",
+          "is served",
+          "served"
+        ],
         "answer": 1,
         "explanation": "조식이 제공되는 것이므로 is served를 씁니다."
       },
       {
         "question": "4. (친구에게) 호텔 가는 길에 길을 잃었습니다.\nWe _______ lost on the way to the hotel.",
-        "options": ["got", "were got", "did"],
+        "options": [
+          "got",
+          "were got",
+          "did"
+        ],
         "answer": 0,
         "explanation": "길을 잃다는 회화에서 got lost가 자연스럽습니다."
       },
       {
         "question": "5. (결제 문제) 이중 결제되었습니다.\nI got _______ twice.",
-        "options": ["charge", "charged", "charging"],
+        "options": [
+          "charge",
+          "charged",
+          "charging"
+        ],
         "answer": 1,
         "explanation": "get 수동태는 get + p.p이므로 charged가 맞습니다."
       },
       {
         "question": "6. (수리 문의) 이거 내일까지 고칠 수 있을까요?\nCan this _______ by tomorrow?",
-        "options": ["be fixed", "fix", "fixed"],
+        "options": [
+          "be fixed",
+          "fix",
+          "fixed"
+        ],
         "answer": 0,
         "explanation": "조동사 수동태는 can + be + p.p입니다."
       },
       {
         "question": "7. (양식 안내) 이 양식은 반드시 작성되어야 합니다.\nThis form must _______ filled out.",
-        "options": ["be", "is", "been"],
+        "options": [
+          "be",
+          "is",
+          "been"
+        ],
         "answer": 0,
         "explanation": "must 뒤에는 동사원형 be가 옵니다. must be filled out이 맞습니다."
       },
       {
         "question": "8. (회의 일정) 회의가 오후 3시로 옮겨졌습니다.\nThe meeting has been _______ to 3 p.m.",
-        "options": ["move", "moved", "moving"],
+        "options": [
+          "move",
+          "moved",
+          "moving"
+        ],
         "answer": 1,
         "explanation": "has been + p.p 형태이므로 moved가 필요합니다."
       },
       {
         "question": "9. (책임 설명) 그 문제는 시스템 오류로 인해 발생했습니다.\nThe issue was caused _______ a system error.",
-        "options": ["by", "for", "with"],
+        "options": [
+          "by",
+          "for",
+          "with"
+        ],
         "answer": 0,
         "explanation": "수동태에서 원인/행위자를 말할 때 by를 씁니다."
       },
       {
         "question": "10. (정중한 불만) 주문이 잘못 입력된 것 같습니다.\nThe order was entered _______.",
-        "options": ["incorrectly", "incorrect", "wrongly person"],
+        "options": [
+          "incorrectly",
+          "incorrect",
+          "wrongly person"
+        ],
         "answer": 0,
         "explanation": "entered라는 동작을 꾸미므로 부사 incorrectly가 자연스럽습니다."
       }
-    ]
+    ],
+    "level": "intermediate"
   }
 ]

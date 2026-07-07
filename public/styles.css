@@ -759,3 +759,24 @@ body {
         justify-content: center;
     }
 }
+
+
+/* ===== 레벨(기초/중급/고급) 구조 ===== */
+.level-actions {
+    margin-top: 8px;
+}
+
+#topic-list .level-header {
+    margin-top: 14px;
+    padding: 6px 10px;
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.55);
+    background: rgba(255, 255, 255, 0.06);
+    border-radius: 8px;
+    cursor: default;
+    pointer-events: none;
+    display: block;
+}

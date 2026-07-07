@@ -1,0 +1,130 @@
+[
+  {
+    "id": "airport_immigration_roleplay",
+    "level": "intermediate",
+    "title": "22과목: 공항·입국심사 실전 문답 - 들리는 질문, 준비된 대답",
+    "explanation": "<div class=\"explanation-block\">\n    <p>입국심사는 '영어 시험'이 아니라 <strong>정해진 질문 목록</strong>입니다. 심사관 질문은 거의 패턴이 고정되어 있어서, 질문 유형과 안전한 대답 틀을 익히면 긴장 없이 통과할 수 있습니다. 핵심 원칙: <strong>짧게, 사실대로, 묻는 것만.</strong></p>\n\n    <h3>1. 방문 목적: purpose 질문</h3>\n    <div class=\"example-box\">\n      <p><strong>Q. What's the purpose of your visit?</strong> 방문 목적이 무엇입니까?<br>\n      <strong>A. I'm here for sightseeing.</strong> 관광입니다.<br>\n      <strong>A. I'm here on business — attending a conference.</strong> 출장입니다 — 컨퍼런스 참석요.</p>\n      <p><strong>주의:</strong> for + 명사(sightseeing/vacation/business)가 가장 짧고 안전합니다. 불필요하게 길게 설명하면 추가 질문만 늘어납니다.</p>\n    </div>\n\n    <h3>2. 체류 기간·장소: how long / where</h3>\n    <div class=\"example-box\">\n      <p><strong>Q. How long are you staying?</strong> 얼마나 머무나요?<br>\n      <strong>A. For ten days.</strong> 10일간요.<br>\n      <strong>Q. Where are you staying?</strong> 어디에 머무나요?<br>\n      <strong>A. At the Hilton in downtown LA.</strong> LA 시내 힐튼입니다.</p>\n      <p><strong>활용 팁:</strong> 기간은 <strong>For + 기간</strong>, 장소는 <strong>At + 호텔명</strong>. 숙소 주소를 스마트폰 메모에 준비해 두면 물었을 때 바로 보여줄 수 있습니다.</p>\n    </div>\n\n    <h3>3. 세관 신고: anything to declare</h3>\n    <div class=\"example-box\">\n      <p><strong>Q. Do you have anything to declare?</strong> 신고할 물품 있나요?<br>\n      <strong>A. No, nothing to declare.</strong> 없습니다.<br>\n      <strong>Q. Are you carrying any food items?</strong> 음식물 있나요?<br>\n      <strong>A. Just some packaged snacks.</strong> 포장된 과자뿐입니다.</p>\n      <p><strong>주의:</strong> 육류·과일·씨앗은 대부분 반입 금지입니다. 애매하면 숨기지 말고 <strong>I have some instant noodles — is that okay?</strong>처럼 먼저 묻는 것이 안전합니다.</p>\n    </div>\n\n    <h3>4. 기내에서: 요청과 문제 해결</h3>\n    <div class=\"example-box\">\n      <p><strong>Could I get a glass of water, please?</strong> 물 한 잔 주시겠어요?<br>\n      <strong>Excuse me, my headphones aren't working.</strong> 헤드폰이 작동하지 않아요.<br>\n      <strong>Could we switch seats? I'd like to sit with my family.</strong> 자리를 바꿀 수 있을까요?</p>\n      <p><strong>활용 팁:</strong> 요청은 <strong>Could I get ~ / Could you ~</strong>가 만능 정중 패턴입니다. Give me ~는 무례하게 들립니다.</p>\n    </div>\n\n    <h3>5. 환승·수하물 문제</h3>\n    <div class=\"example-box\">\n      <p><strong>I have a connecting flight to Chicago. Where do I go?</strong> 시카고행 환승인데 어디로 가나요?<br>\n      <strong>My baggage didn't arrive.</strong> 수하물이 도착하지 않았어요.<br>\n      <strong>Could you check where it is? Here's my baggage claim tag.</strong> 어디 있는지 확인해 주시겠어요? 수하물표 여기 있습니다.</p>\n      <p><strong>주의:</strong> 수하물 분실 시 baggage claim tag(짐표)와 탑승권을 함께 제시하며 말하면 대화가 절반으로 줄어듭니다.</p>\n    </div>\n  </div>",
+    "quiz": [
+      {
+        "question": "1. (입국심사) 'What's the purpose of your visit?'에 관광 목적으로 가장 안전한 대답은?",
+        "options": [
+          "I want to see everything in America.",
+          "I'm here for sightseeing.",
+          "My purpose is very simple."
+        ],
+        "answer": 1,
+        "explanation": "for + 목적 명사가 가장 짧고 명확합니다. 길게 설명할수록 추가 질문이 늘어납니다."
+      },
+      {
+        "question": "2. (입국심사) 'How long are you staying?' — 10일 체류 예정이다.\n_______ ten days.",
+        "options": [
+          "During",
+          "For",
+          "Until"
+        ],
+        "answer": 1,
+        "explanation": "기간의 길이는 For + 기간. During은 '~동안에(특정 기간 중)', Until은 '~까지'로 뉘앙스가 다릅니다."
+      },
+      {
+        "question": "3. (입국심사) 'Where are you staying?'에 대한 자연스러운 대답은?",
+        "options": [
+          "I'm staying at the Marriott near the airport.",
+          "I stay to the Marriott.",
+          "In the Marriott I will stay."
+        ],
+        "answer": 0,
+        "explanation": "be staying at + 숙소명이 표준입니다. 임시 체류이므로 현재진행형이 자연스럽습니다."
+      },
+      {
+        "question": "4. (세관) 'Do you have anything to declare?' — 신고 물품이 없다.\nNo, _______ to declare.",
+        "options": [
+          "anything",
+          "nothing",
+          "something"
+        ],
+        "answer": 1,
+        "explanation": "부정 대답은 nothing to declare가 굳어진 표현입니다. No, I don't have anything to declare.도 가능합니다."
+      },
+      {
+        "question": "5. (세관) 컵라면을 가져왔는데 반입 가능한지 먼저 확인하고 싶다. 가장 적절한 말은?",
+        "options": [
+          "가방 깊숙이 넣고 조용히 통과한다",
+          "I have some instant noodles — is that okay?",
+          "This is not food. This is Korean culture."
+        ],
+        "answer": 1,
+        "explanation": "애매한 물품은 먼저 묻는 것이 안전합니다. 허위 신고가 적발되면 벌금 대상입니다."
+      },
+      {
+        "question": "6. (기내) 물 한 잔을 정중히 요청하려면?\n_______ a glass of water, please?",
+        "options": [
+          "Give me",
+          "Could I get",
+          "I need"
+        ],
+        "answer": 1,
+        "explanation": "Could I get ~, please?가 표준 정중 요청입니다. Give me는 명령조로 무례하게 들립니다."
+      },
+      {
+        "question": "7. (기내) 헤드폰이 고장났다고 알리는 자연스러운 표현은?",
+        "options": [
+          "My headphones aren't working.",
+          "My headphones are broken heart.",
+          "Headphones no sound."
+        ],
+        "answer": 0,
+        "explanation": "장비 고장은 isn't/aren't working이 가장 자연스럽습니다. (The Wi-Fi isn't working. 패턴과 동일)"
+      },
+      {
+        "question": "8. (기내) 가족과 함께 앉기 위해 자리 교체를 부탁하고 싶다.\nCould we _______ seats? I'd like to sit with my family.",
+        "options": [
+          "change to",
+          "switch",
+          "move on"
+        ],
+        "answer": 1,
+        "explanation": "switch seats가 '자리를 서로 바꾸다'의 관용 표현입니다."
+      },
+      {
+        "question": "9. (환승) 시카고행 연결편이 있다.\nI have a _______ flight to Chicago.",
+        "options": [
+          "connecting",
+          "connected",
+          "connection"
+        ],
+        "answer": 0,
+        "explanation": "connecting flight가 '환승 항공편'의 표준 표현입니다."
+      },
+      {
+        "question": "10. (수하물) 짐이 나오지 않았다. 카운터에서 첫 마디로 가장 적절한 것은?",
+        "options": [
+          "Where is my bag? Find it now.",
+          "Excuse me, my baggage didn't arrive.",
+          "I think somebody stole my bag."
+        ],
+        "answer": 1,
+        "explanation": "사실을 담담히 전달하는 것이 우선입니다. didn't arrive가 상황을 정확히 설명합니다."
+      },
+      {
+        "question": "11. (수하물) 직원이 확인을 위해 요구할 가능성이 가장 높은 것은?",
+        "options": [
+          "여권 사진 원본 파일",
+          "baggage claim tag(수하물표)",
+          "호텔 조식 쿠폰"
+        ],
+        "answer": 1,
+        "explanation": "수하물 추적은 claim tag 번호로 합니다. 탑승권에 붙여준 스티커를 버리지 마세요."
+      },
+      {
+        "question": "12. (입국심사) 출장 목적 + 컨퍼런스 참석을 한 문장으로 답하면?",
+        "options": [
+          "I'm here on business — attending a conference.",
+          "I'm here in business for conference.",
+          "Business conference is my visit."
+        ],
+        "answer": 0,
+        "explanation": "on business(출장으로)가 고정 표현이고, 뒤에 분사구로 구체 활동을 덧붙이면 깔끔합니다."
+      }
+    ]
+  }
+]

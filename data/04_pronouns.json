@@ -6,64 +6,105 @@
     "quiz": [
       {
         "question": "1. (메뉴판을 가리키며) 이걸로 할게요.\nI'll have _______ please.",
-        "options": ["this", "these", "those"],
+        "options": [
+          "this",
+          "these",
+          "those"
+        ],
         "answer": 0,
         "explanation": "가까이 있는 하나를 가리킬 때는 this를 씁니다."
       },
       {
         "question": "2. (매대 위 여러 물건) 이것들은 얼마인가요?\nHow much are _______?",
-        "options": ["this", "that", "these"],
+        "options": [
+          "this",
+          "that",
+          "these"
+        ],
         "answer": 2,
         "explanation": "가까이 있는 여러 개는 these입니다."
       },
       {
         "question": "3. (전화) 여보세요, 김민지입니다.\nHello, _______ is Minji Kim.",
-        "options": ["I", "this", "that"],
+        "options": [
+          "I",
+          "this",
+          "that"
+        ],
         "answer": 1,
         "explanation": "전화에서 자신을 밝힐 때는 This is 이름이 자연스럽습니다."
       },
       {
         "question": "4. (기차에서) 이 자리는 제 것입니다.\nThis seat is _______.",
-        "options": ["my", "mine", "me"],
+        "options": [
+          "my",
+          "mine",
+          "me"
+        ],
         "answer": 1,
         "explanation": "mine은 '내 것'이라는 소유대명사라 뒤에 명사가 필요 없습니다."
       },
       {
         "question": "5. (짐 확인) 저 캐리어 당신 건가요?\nIs that suitcase _______?",
-        "options": ["your", "you", "yours"],
+        "options": [
+          "your",
+          "you",
+          "yours"
+        ],
         "answer": 2,
         "explanation": "당신의 것이라는 뜻은 yours입니다. your 뒤에는 명사가 와야 합니다."
       },
       {
         "question": "6. (직접 예약) 제가 직접 예약했습니다.\nI booked it _______.",
-        "options": ["myself", "mine", "me"],
+        "options": [
+          "myself",
+          "mine",
+          "me"
+        ],
         "answer": 0,
         "explanation": "직접 했다고 강조할 때는 myself를 씁니다."
       },
       {
         "question": "7. (일정 조율) 두 시간 중 아무 때나 괜찮습니다.\n_______ time works for me.",
-        "options": ["Both", "Either", "Neither"],
+        "options": [
+          "Both",
+          "Either",
+          "Neither"
+        ],
         "answer": 1,
         "explanation": "두 선택지 중 어느 하나든 괜찮다는 뜻은 Either time works for me입니다."
       },
       {
         "question": "8. (체크인) 가방이 몇 개이신가요?\nHow _______ bags do you have?",
-        "options": ["much", "many", "a lot"],
+        "options": [
+          "much",
+          "many",
+          "a lot"
+        ],
         "answer": 1,
         "explanation": "bags는 셀 수 있는 복수 명사이므로 how many를 씁니다."
       },
       {
         "question": "9. (회의 전) 질문이 몇 가지 있습니다.\nI have _______ questions.",
-        "options": ["a few", "a little", "much"],
+        "options": [
+          "a few",
+          "a little",
+          "much"
+        ],
         "answer": 0,
         "explanation": "questions는 셀 수 있으므로 a few questions가 자연스럽습니다."
       },
       {
         "question": "10. (회의 전) 시간이 조금 있습니다.\nI have _______ time before the meeting.",
-        "options": ["a few", "a little", "many"],
+        "options": [
+          "a few",
+          "a little",
+          "many"
+        ],
         "answer": 1,
         "explanation": "time은 셀 수 없는 명사이므로 a little time을 씁니다."
       }
-    ]
+    ],
+    "level": "basic"
   }
 ]

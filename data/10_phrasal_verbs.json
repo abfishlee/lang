@@ -6,64 +6,105 @@
     "quiz": [
       {
         "question": "1. (비행 일정) 비행기는 8시에 이륙합니다.\nThe plane _______ at 8.",
-        "options": ["takes off", "gets off", "drops off"],
+        "options": [
+          "takes off",
+          "gets off",
+          "drops off"
+        ],
         "answer": 0,
         "explanation": "비행기가 이륙하다는 take off입니다."
       },
       {
         "question": "2. (기차 안내) 다음 정류장에서 내리세요.\n_______ at the next stop.",
-        "options": ["Get off", "Take off", "Drop off"],
+        "options": [
+          "Get off",
+          "Take off",
+          "Drop off"
+        ],
         "answer": 0,
         "explanation": "버스/기차에서 내리다는 get off입니다."
       },
       {
         "question": "3. (우버 기사에게) 이 입구에서 내려주실 수 있나요?\nCould you _______ me _______ at this entrance?",
-        "options": ["pick / up", "drop / off", "get / off"],
+        "options": [
+          "pick / up",
+          "drop / off",
+          "get / off"
+        ],
         "answer": 1,
         "explanation": "차로 데려다주고 내려주다는 drop someone off입니다."
       },
       {
         "question": "4. (호텔) 몇 시까지 체크아웃해야 하나요?\nWhat time do we have to _______?",
-        "options": ["check out", "check up", "check over"],
+        "options": [
+          "check out",
+          "check up",
+          "check over"
+        ],
         "answer": 0,
         "explanation": "호텔에서 방을 비우고 나가는 것은 check out입니다."
       },
       {
         "question": "5. (일정 변경) 회의를 금요일로 미룰 수 있을까요?\nCan we _______ the meeting until Friday?",
-        "options": ["call off", "put off", "take over"],
+        "options": [
+          "call off",
+          "put off",
+          "take over"
+        ],
         "answer": 1,
         "explanation": "회의를 나중으로 연기하는 것은 put off입니다. call off는 취소입니다."
       },
       {
         "question": "6. (취소) 그들이 회의를 취소했습니다.\nThey _______ the meeting.",
-        "options": ["called off", "held up", "filled in"],
+        "options": [
+          "called off",
+          "held up",
+          "filled in"
+        ],
         "answer": 0,
         "explanation": "일정이나 행사를 취소하다는 call off입니다."
       },
       {
         "question": "7. (업무 문제) 무엇이 잘못됐는지 알아보는 중입니다.\nI'm trying to _______ what went wrong.",
-        "options": ["figure out", "point out", "drop off"],
+        "options": [
+          "figure out",
+          "point out",
+          "drop off"
+        ],
         "answer": 0,
         "explanation": "원인이나 해결책을 알아내다는 figure out입니다."
       },
       {
         "question": "8. (비즈니스 답변) 확인해 보고 다시 연락드리겠습니다.\nI'll _______ it and get back to you.",
-        "options": ["look into", "run into", "get along with"],
+        "options": [
+          "look into",
+          "run into",
+          "get along with"
+        ],
         "answer": 0,
         "explanation": "문제를 조사하거나 확인해 보다는 look into입니다."
       },
       {
         "question": "9. (인수인계) 그녀가 다음 주에 프로젝트를 넘겨받습니다.\nShe will _______ the project next week.",
-        "options": ["take over", "take off", "take out"],
+        "options": [
+          "take over",
+          "take off",
+          "take out"
+        ],
         "answer": 0,
         "explanation": "업무나 책임을 넘겨받다는 take over입니다."
       },
       {
         "question": "10. (우연한 만남) 호텔에서 고객을 우연히 만났습니다.\nI _______ a client at the hotel.",
-        "options": ["ran into", "let down", "called off"],
+        "options": [
+          "ran into",
+          "let down",
+          "called off"
+        ],
         "answer": 0,
         "explanation": "사람을 우연히 마주치다는 run into입니다."
       }
-    ]
+    ],
+    "level": "advanced"
   }
 ]

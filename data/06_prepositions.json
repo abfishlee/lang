@@ -6,64 +6,105 @@
     "quiz": [
       {
         "question": "1. (약속 장소) 공항에서 만나요.\nI'll meet you _______ the airport.",
-        "options": ["at", "in", "on"],
+        "options": [
+          "at",
+          "in",
+          "on"
+        ],
         "answer": 0,
         "explanation": "공항을 약속 지점으로 말할 때는 at the airport가 자연스럽습니다."
       },
       {
         "question": "2. (현재 위치) 공항 건물 안에 있어요.\nI'm _______ the airport.",
-        "options": ["at", "in", "on"],
+        "options": [
+          "at",
+          "in",
+          "on"
+        ],
         "answer": 1,
         "explanation": "공간 안에 있다는 느낌은 in the airport입니다."
       },
       {
         "question": "3. (교통) 지금 버스에 탔습니다.\nI'm _______ the bus.",
-        "options": ["in", "on", "at"],
+        "options": [
+          "in",
+          "on",
+          "at"
+        ],
         "answer": 1,
         "explanation": "버스/기차/비행기 같은 대중교통은 on을 씁니다."
       },
       {
         "question": "4. (택시) 택시 안에 있습니다.\nI'm _______ a taxi.",
-        "options": ["on", "at", "in"],
+        "options": [
+          "on",
+          "at",
+          "in"
+        ],
         "answer": 2,
         "explanation": "택시/차는 안에 들어가는 느낌이라 in을 씁니다."
       },
       {
         "question": "5. (시간) 회의는 오후 3시입니다.\nThe meeting is _______ 3 p.m.",
-        "options": ["at", "on", "in"],
+        "options": [
+          "at",
+          "on",
+          "in"
+        ],
         "answer": 0,
         "explanation": "정확한 시각은 at을 씁니다."
       },
       {
         "question": "6. (기간) 거기서 3일 동안 머물렀습니다.\nI stayed there _______ three days.",
-        "options": ["during", "for", "while"],
+        "options": [
+          "during",
+          "for",
+          "while"
+        ],
         "answer": 1,
         "explanation": "숫자로 된 기간은 for three days처럼 for를 씁니다."
       },
       {
         "question": "7. (비행 중) 비행 중에 잤습니다.\nI slept _______ the flight.",
-        "options": ["for", "during", "while"],
+        "options": [
+          "for",
+          "during",
+          "while"
+        ],
         "answer": 1,
         "explanation": "the flight처럼 명사 앞에는 during을 씁니다."
       },
       {
         "question": "8. (마감) 금요일까지 답장해 주세요.\nPlease reply _______ Friday.",
-        "options": ["by", "until", "for"],
+        "options": [
+          "by",
+          "until",
+          "for"
+        ],
         "answer": 0,
         "explanation": "그때까지 완료해야 하는 마감은 by를 씁니다."
       },
       {
         "question": "9. (체류) 금요일까지 뉴욕에 있을 예정입니다.\nI'll be in New York _______ Friday.",
-        "options": ["by", "until", "during"],
+        "options": [
+          "by",
+          "until",
+          "during"
+        ],
         "answer": 1,
         "explanation": "상태가 금요일까지 계속되는 것이므로 until을 씁니다."
       },
       {
         "question": "10. (길 안내) 약국은 은행 맞은편에 있습니다.\nThe pharmacy is _______ the bank.",
-        "options": ["next to", "across from", "through"],
+        "options": [
+          "next to",
+          "across from",
+          "through"
+        ],
         "answer": 1,
         "explanation": "길 건너 맞은편은 across from입니다."
       }
-    ]
+    ],
+    "level": "basic"
   }
 ]

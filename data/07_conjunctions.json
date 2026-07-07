@@ -6,64 +6,105 @@
     "quiz": [
       {
         "question": "1. (지각 설명) 비행기가 지연돼서 늦었습니다.\nI'm late _______ my flight was delayed.",
-        "options": ["so", "because", "although"],
+        "options": [
+          "so",
+          "because",
+          "although"
+        ],
         "answer": 1,
         "explanation": "뒤에 늦은 이유가 오므로 because를 씁니다."
       },
       {
         "question": "2. (결과 설명) 비행기가 지연됐고, 그래서 늦었습니다.\nMy flight was delayed, _______ I'm late.",
-        "options": ["so", "because", "unless"],
+        "options": [
+          "so",
+          "because",
+          "unless"
+        ],
         "answer": 0,
         "explanation": "앞 문장의 결과가 뒤에 오므로 so가 맞습니다."
       },
       {
         "question": "3. (후기) 호텔은 비쌌지만 위치는 완벽했습니다.\n_______ the hotel was expensive, the location was perfect.",
-        "options": ["Although", "Because", "Unless"],
+        "options": [
+          "Although",
+          "Because",
+          "Unless"
+        ],
         "answer": 0,
         "explanation": "비쌌다는 조건과 반대되는 긍정 결과를 말하므로 Although가 자연스럽습니다."
       },
       {
         "question": "4. (조기 체크인) 방이 가능하면 일찍 체크인하고 싶습니다.\n_______ the room is available, I'd like to check in early.",
-        "options": ["If", "Unless", "While"],
+        "options": [
+          "If",
+          "Unless",
+          "While"
+        ],
         "answer": 0,
         "explanation": "조건을 말하는 문장이므로 If를 씁니다."
       },
       {
         "question": "5. (서두르기) 지금 출발하지 않으면 기차를 놓칠 겁니다.\n_______ we leave now, we'll miss the train.",
-        "options": ["If", "Unless", "When"],
+        "options": [
+          "If",
+          "Unless",
+          "When"
+        ],
         "answer": 1,
         "explanation": "unless는 if not, 즉 ~하지 않으면이라는 뜻입니다."
       },
       {
         "question": "6. (도착 후 연락) 도착하자마자 이메일드리겠습니다.\nI'll email you _______ I arrive.",
-        "options": ["as soon as", "while", "unless"],
+        "options": [
+          "as soon as",
+          "while",
+          "unless"
+        ],
         "answer": 0,
         "explanation": "~하자마자는 as soon as입니다."
       },
       {
         "question": "7. (도난 설명) 제가 자는 동안 누군가 가방을 가져갔습니다.\nSomeone took my bag _______ I was sleeping.",
-        "options": ["during", "while", "because"],
+        "options": [
+          "during",
+          "while",
+          "because"
+        ],
         "answer": 1,
         "explanation": "뒤에 주어+동사가 있으므로 while I was sleeping이 맞습니다."
       },
       {
         "question": "8. (직원 설명) 저분이 저를 도와준 직원입니다.\nHe's the staff member _______ helped me.",
-        "options": ["who", "which", "where"],
+        "options": [
+          "who",
+          "which",
+          "where"
+        ],
         "answer": 0,
         "explanation": "사람을 설명하고 뒤에서 주어 역할을 하므로 who를 씁니다."
       },
       {
         "question": "9. (호텔 설명) 여기가 제가 예약한 호텔입니다.\nThis is the hotel _______.",
-        "options": ["I booked", "who I booked", "where I booked it"],
+        "options": [
+          "I booked",
+          "who I booked",
+          "where I booked it"
+        ],
         "answer": 0,
         "explanation": "목적격 관계대명사 that/which는 회화에서 생략 가능해서 the hotel I booked가 자연스럽습니다."
       },
       {
         "question": "10. (장소 찾기) 조용히 일할 수 있는 카페를 찾고 있습니다.\nI'm looking for a cafe _______ I can work quietly.",
-        "options": ["who", "where", "which"],
+        "options": [
+          "who",
+          "where",
+          "which"
+        ],
         "answer": 1,
         "explanation": "장소에서 어떤 일을 할 수 있는지 설명하므로 where가 자연스럽습니다."
       }
-    ]
+    ],
+    "level": "intermediate"
   }
 ]

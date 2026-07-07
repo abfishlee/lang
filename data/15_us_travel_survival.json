@@ -6,64 +6,105 @@
     "quiz": [
       {
         "question": "1. (입국 심사) 방문 목적이 무엇인가요?\nWhat is the _______ of your visit?",
-        "options": ["purpose", "reason", "business"],
+        "options": [
+          "purpose",
+          "reason",
+          "business"
+        ],
         "answer": 0,
         "explanation": "입국 심사의 대표 질문은 What is the purpose of your visit?입니다."
       },
       {
         "question": "2. (입국 심사) 제 일정표가 여기 있습니다.\nHere is my _______.",
-        "options": ["itinerary", "recipe", "receipt"],
+        "options": [
+          "itinerary",
+          "recipe",
+          "receipt"
+        ],
         "answer": 0,
         "explanation": "여행 일정표는 itinerary입니다."
       },
       {
         "question": "3. (TSA) 신발을 벗어주세요.\nPlease _______ your shoes.",
-        "options": ["take off", "put off", "drop off"],
+        "options": [
+          "take off",
+          "put off",
+          "drop off"
+        ],
         "answer": 0,
         "explanation": "신발/옷을 벗다는 take off입니다."
       },
       {
         "question": "4. (TSA) 주머니를 비우세요.\n_______ your pockets.",
-        "options": ["Empty", "Leave", "Open"],
+        "options": [
+          "Empty",
+          "Leave",
+          "Open"
+        ],
         "answer": 0,
         "explanation": "주머니를 비우다는 empty your pockets입니다."
       },
       {
         "question": "5. (식당) 봉사료가 포함되어 있나요?\nIs _______ included?",
-        "options": ["gratuity", "gratitude", "greatness"],
+        "options": [
+          "gratuity",
+          "gratitude",
+          "greatness"
+        ],
         "answer": 0,
         "explanation": "미국 식당에서 봉사료/팁은 gratuity라고 표시될 수 있습니다."
       },
       {
         "question": "6. (식당) 똑같이 나눠 계산할 수 있나요?\nCan we split it _______?",
-        "options": ["evenly", "every", "equal"],
+        "options": [
+          "evenly",
+          "every",
+          "equal"
+        ],
         "answer": 0,
         "explanation": "금액을 똑같이 나누다는 split it evenly입니다."
       },
       {
         "question": "7. (우버 확인) 민지 픽업 오신 차 맞나요?\nAre you here _______ Minji?",
-        "options": ["for", "to", "at"],
+        "options": [
+          "for",
+          "to",
+          "at"
+        ],
         "answer": 0,
         "explanation": "누군가를 픽업하러 왔는지 확인할 때 Are you here for 이름?을 씁니다."
       },
       {
         "question": "8. (우버) 이 입구에서 내려주실 수 있나요?\nCould you _______ me off at this entrance?",
-        "options": ["drop", "pick", "take"],
+        "options": [
+          "drop",
+          "pick",
+          "take"
+        ],
         "answer": 0,
         "explanation": "차로 데려다주고 내려주다는 drop someone off입니다."
       },
       {
         "question": "9. (계산대) 카드 태그해도 되나요?\nCan I _______ my card?",
-        "options": ["tap", "hit", "knock"],
+        "options": [
+          "tap",
+          "hit",
+          "knock"
+        ],
         "answer": 0,
         "explanation": "비접촉 결제는 tap my card라고 합니다."
       },
       {
         "question": "10. (스몰토크) 한국에서 여행 왔습니다.\nI'm visiting _______ Korea.",
-        "options": ["from", "to", "by"],
+        "options": [
+          "from",
+          "to",
+          "by"
+        ],
         "answer": 0,
         "explanation": "~에서 왔다/방문 중이다는 visiting from Korea라고 말합니다."
       }
-    ]
+    ],
+    "level": "intermediate"
   }
 ]

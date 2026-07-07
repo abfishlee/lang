@@ -1,6 +1,12 @@
 /* public/script.js */
 let grammarData = [];
 let visibleMode = 'all';
+let levelFilter = 'all';
+const LEVEL_META = {
+    basic: { label: '기초 BASIC' },
+    intermediate: { label: '중급 INTERMEDIATE' },
+    advanced: { label: '고급 ADVANCED' }
+};
 let activeQuiz = [];
 let activeMistakeQuiz = [];
 let lastMissedQuestions = [];
@@ -588,23 +594,41 @@ function persistSpeakingProgress() {
 
 function renderSidebar() {
     topicList.innerHTML = ''; // clear existing
-    grammarData.forEach((topic, index) => {
-        const progress = getLessonProgress(topic.id);
-        const shouldShow = visibleMode === 'all' || !progress.completed || progress.missed > 0;
-        if (!shouldShow) return;
+    const levels = ['basic', 'intermediate', 'advanced'];
+    levels.forEach((level) => {
+        if (levelFilter !== 'all' && levelFilter !== level) return;
 
-        const li = document.createElement('li');
-        const title = document.createElement('span');
-        title.textContent = topic.title;
-        const badge = document.createElement('small');
-        badge.textContent = progress.completed ? `${progress.bestScore}%` : '학습 전';
-        badge.className = progress.completed ? 'done-badge' : 'todo-badge';
-        li.append(title, badge);
-        if (index === currentTopicIndex) {
-            li.classList.add('active');
-        }
-        li.addEventListener('click', () => selectTopic(index));
-        topicList.appendChild(li);
+        const levelAll = [];
+        grammarData.forEach((topic, index) => {
+            if ((topic.level || 'basic') !== level) return;
+            levelAll.push({ topic, index, progress: getLessonProgress(topic.id) });
+        });
+        if (!levelAll.length) return;
+
+        const visible = levelAll.filter(({ progress }) =>
+            visibleMode === 'all' || !progress.completed || progress.missed > 0);
+        if (!visible.length) return;
+
+        const done = levelAll.filter(({ progress }) => progress.completed).length;
+        const header = document.createElement('li');
+        header.className = 'level-header';
+        header.textContent = `${LEVEL_META[level].label} · ${done}/${levelAll.length} 완료`;
+        topicList.appendChild(header);
+
+        visible.forEach(({ topic, index, progress }) => {
+            const li = document.createElement('li');
+            const title = document.createElement('span');
+            title.textContent = topic.title;
+            const badge = document.createElement('small');
+            badge.textContent = progress.completed ? `${progress.bestScore}%` : '학습 전';
+            badge.className = progress.completed ? 'done-badge' : 'todo-badge';
+            li.append(title, badge);
+            if (index === currentTopicIndex) {
+                li.classList.add('active');
+            }
+            li.addEventListener('click', () => selectTopic(index));
+            topicList.appendChild(li);
+        });
     });
 
     if (!topicList.children.length) {
@@ -1059,6 +1083,14 @@ showReviewBtn.addEventListener('click', () => {
     showReviewBtn.classList.add('active');
     showAllBtn.classList.remove('active');
     renderSidebar();
+});
+
+document.querySelectorAll('.level-chip').forEach((chip) => {
+    chip.addEventListener('click', () => {
+        levelFilter = chip.dataset.level;
+        document.querySelectorAll('.level-chip').forEach((c) => c.classList.toggle('active', c === chip));
+        renderSidebar();
+    });
 });
 
 resetProgressBtn.addEventListener('click', () => {

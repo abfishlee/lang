@@ -6,64 +6,105 @@
     "quiz": [
       {
         "question": "1. (오해) 오해가 있었던 것 같습니다.\nI think there was a _______.",
-        "options": ["misunderstanding", "mistaking", "missing"],
+        "options": [
+          "misunderstanding",
+          "mistaking",
+          "missing"
+        ],
         "answer": 0,
         "explanation": "오해는 misunderstanding입니다."
       },
       {
         "question": "2. (사과) 무례하게 굴려던 건 아니었습니다.\nI didn't mean to be _______.",
-        "options": ["rude", "hard", "wrong"],
+        "options": [
+          "rude",
+          "hard",
+          "wrong"
+        ],
         "answer": 0,
         "explanation": "무례한은 rude입니다."
       },
       {
         "question": "3. (주문 문제) 이건 제가 주문한 것이 아닌 것 같습니다.\nI think this isn't what I _______.",
-        "options": ["ordered", "asked", "bought"],
+        "options": [
+          "ordered",
+          "asked",
+          "bought"
+        ],
         "answer": 0,
         "explanation": "식당에서 주문한 것은 order를 씁니다."
       },
       {
         "question": "4. (환불) 이거 반품하고 싶습니다.\nI'd like to _______ this.",
-        "options": ["return", "refund", "receipt"],
+        "options": [
+          "return",
+          "refund",
+          "receipt"
+        ],
         "answer": 0,
         "explanation": "물건을 반품하다는 return입니다."
       },
       {
         "question": "5. (불량품) 이건 불량품입니다.\nIt's _______.",
-        "options": ["defective", "perfect", "included"],
+        "options": [
+          "defective",
+          "perfect",
+          "included"
+        ],
         "answer": 0,
         "explanation": "불량품/결함 있는 상태는 defective입니다."
       },
       {
         "question": "6. (선택지 확인) 제가 선택할 수 있는 방법이 무엇인가요?\nWhat are my _______?",
-        "options": ["options", "opinions", "orders"],
+        "options": [
+          "options",
+          "opinions",
+          "orders"
+        ],
         "answer": 0,
         "explanation": "가능한 선택지는 options입니다."
       },
       {
         "question": "7. (관리자 요청) 매니저와 이야기할 수 있을까요?\nCould I speak with a _______?",
-        "options": ["manager", "management", "manage"],
+        "options": [
+          "manager",
+          "management",
+          "manage"
+        ],
         "answer": 0,
         "explanation": "매니저 한 사람은 a manager입니다."
       },
       {
         "question": "8. (공감) 정말 스트레스였겠네요.\nThat must have been _______.",
-        "options": ["stressful", "stressed", "stress"],
+        "options": [
+          "stressful",
+          "stressed",
+          "stress"
+        ],
         "answer": 0,
         "explanation": "상황이 스트레스를 유발했다는 뜻은 stressful입니다."
       },
       {
         "question": "9. (면접 실수) 순간 머릿속이 하얘졌습니다.\nI _______ out for a second.",
-        "options": ["blanked", "blacked", "missed"],
+        "options": [
+          "blanked",
+          "blacked",
+          "missed"
+        ],
         "answer": 0,
         "explanation": "긴장해서 머릿속이 하얘지다는 blank out입니다."
       },
       {
         "question": "10. (다시 말하기) 다시 표현해 보겠습니다.\nLet me _______ that.",
-        "options": ["rephrase", "repeat to", "repair"],
+        "options": [
+          "rephrase",
+          "repeat to",
+          "repair"
+        ],
         "answer": 0,
         "explanation": "같은 내용을 다른 말로 다시 표현하다는 rephrase입니다."
       }
-    ]
+    ],
+    "level": "intermediate"
   }
 ]

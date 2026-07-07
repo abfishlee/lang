@@ -6,64 +6,105 @@
     "quiz": [
       {
         "question": "1. (호텔에서) 이번 주에는 힐튼에 머물고 있습니다.\nI _______ at the Hilton this week.",
-        "options": ["stay", "am staying", "have stayed"],
+        "options": [
+          "stay",
+          "am staying",
+          "have stayed"
+        ],
         "answer": 1,
         "explanation": "이번 주에만 해당하는 임시 체류이므로 현재진행형 am staying이 자연스럽습니다."
       },
       {
         "question": "2. (기차 시간표) 기차는 8시 15분에 출발합니다.\nThe train _______ at 8:15.",
-        "options": ["leaves", "is leaving", "has left"],
+        "options": [
+          "leaves",
+          "is leaving",
+          "has left"
+        ],
         "answer": 0,
         "explanation": "시간표처럼 정해진 공식 일정은 미래 의미라도 단순현재를 자주 씁니다."
       },
       {
         "question": "3. (호텔 데스크) 어제 Kim 이름으로 방을 예약했습니다.\nI _______ a room yesterday under the name Kim.",
-        "options": ["have booked", "booked", "am booking"],
+        "options": [
+          "have booked",
+          "booked",
+          "am booking"
+        ],
         "answer": 1,
         "explanation": "yesterday라는 명확한 과거 시점이 있으므로 단순과거 booked를 씁니다."
       },
       {
         "question": "4. (경찰서에서) 가방을 도난당했을 때 저는 자고 있었습니다.\nI _______ when my bag was stolen.",
-        "options": ["slept", "was sleeping", "have slept"],
+        "options": [
+          "slept",
+          "was sleeping",
+          "have slept"
+        ],
         "answer": 1,
         "explanation": "도난 사건이 일어난 순간의 배경 행동이므로 과거진행형 was sleeping이 맞습니다."
       },
       {
         "question": "5. (공항에서) 여권을 잃어버렸습니다. 그래서 지금 없습니다.\nI _______ my passport.",
-        "options": ["lost", "have lost", "was losing"],
+        "options": [
+          "lost",
+          "have lost",
+          "was losing"
+        ],
         "answer": 1,
         "explanation": "과거 사건의 결과가 지금 문제로 남아 있으므로 현재완료 have lost가 자연스럽습니다."
       },
       {
         "question": "6. (식당 컴플레인) 저희는 40분째 기다리고 있습니다.\nWe _______ for 40 minutes.",
-        "options": ["waited", "are waiting", "have been waiting"],
+        "options": [
+          "waited",
+          "are waiting",
+          "have been waiting"
+        ],
         "answer": 2,
         "explanation": "과거부터 지금까지 기다림이 계속되고 있음을 강조하므로 현재완료진행을 씁니다."
       },
       {
         "question": "7. (식당 주문) 스테이크로 할게요. 방금 결정했습니다.\nI _______ the steak.",
-        "options": ["will have", "am going to have", "had"],
+        "options": [
+          "will have",
+          "am going to have",
+          "had"
+        ],
         "answer": 0,
         "explanation": "주문 순간에 결정하는 말은 will have가 자연스럽습니다."
       },
       {
         "question": "8. (내일 일정) 내일 고객사를 방문할 예정입니다.\nI _______ visit the client tomorrow.",
-        "options": ["will", "am going to", "visited"],
+        "options": [
+          "will",
+          "am going to",
+          "visited"
+        ],
         "answer": 1,
         "explanation": "이미 계획된 일정은 be going to가 자연스럽습니다."
       },
       {
         "question": "9. (경험 묻기) 뉴욕에 가본 적 있나요?\n_______ you ever _______ to New York?",
-        "options": ["Did / go", "Have / been", "Are / going"],
+        "options": [
+          "Did / go",
+          "Have / been",
+          "Are / going"
+        ],
         "answer": 1,
         "explanation": "인생 경험을 묻는 표현은 Have you ever been to...?가 가장 자연스럽습니다."
       },
       {
         "question": "10. (회의 일정) 저는 3시에 Sarah를 만나기로 했습니다.\nI _______ Sarah at 3.",
-        "options": ["meet", "am meeting", "have met"],
+        "options": [
+          "meet",
+          "am meeting",
+          "have met"
+        ],
         "answer": 1,
         "explanation": "이미 잡힌 개인 일정은 현재진행형 am meeting으로 미래를 표현할 수 있습니다."
       }
-    ]
+    ],
+    "level": "basic"
   }
 ]

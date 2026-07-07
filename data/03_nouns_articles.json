@@ -6,64 +6,105 @@
     "quiz": [
       {
         "question": "1. (호텔 프론트) 예약이 있습니다.\nI have _______ reservation.",
-        "options": ["a", "the", "some"],
+        "options": [
+          "a",
+          "the",
+          "some"
+        ],
         "answer": 0,
         "explanation": "처음 꺼내는 예약 하나를 말하므로 a reservation이 자연스럽습니다."
       },
       {
         "question": "2. (식당에서 눈앞의 테이블) 이 테이블 좀 닦아주시겠어요?\nCould you clean _______ table?",
-        "options": ["a", "an", "the"],
+        "options": [
+          "a",
+          "an",
+          "the"
+        ],
         "answer": 2,
         "explanation": "서로 보고 있거나 문맥상 정해진 특정 테이블이므로 the table입니다."
       },
       {
         "question": "3. (이야기 연결) 호텔 근처에서 카페 하나를 찾았어요. 그 카페는 커피가 좋아요.\nI found _______ cafe near the hotel. _______ cafe has great coffee.",
-        "options": ["a / The", "the / A", "some / A"],
+        "options": [
+          "a / The",
+          "the / A",
+          "some / A"
+        ],
         "answer": 0,
         "explanation": "처음 소개할 때는 a cafe, 다시 말할 때는 the cafe로 받습니다."
       },
       {
         "question": "4. (안내소에서) 정보 좀 얻을 수 있을까요?\nCan I get some _______?",
-        "options": ["information", "informations", "an information"],
+        "options": [
+          "information",
+          "informations",
+          "an information"
+        ],
         "answer": 0,
         "explanation": "information은 셀 수 없는 명사라 -s나 a/an을 붙이지 않습니다."
       },
       {
         "question": "5. (공항에서) 수하물이 두 개 있습니다.\nI have two _______.",
-        "options": ["luggages", "pieces of luggage", "a luggage"],
+        "options": [
+          "luggages",
+          "pieces of luggage",
+          "a luggage"
+        ],
         "answer": 1,
         "explanation": "luggage는 불가산 명사이므로 two pieces of luggage 또는 two bags라고 말합니다."
       },
       {
         "question": "6. (카페에서) 물 좀 받을 수 있을까요?\nCould I get _______ water?",
-        "options": ["some", "any", "a"],
+        "options": [
+          "some",
+          "any",
+          "a"
+        ],
         "answer": 0,
         "explanation": "요청에서는 의문문이어도 상대가 줄 것을 기대하므로 some을 자주 씁니다."
       },
       {
         "question": "7. (결제 전) 현금이 하나도 없습니다.\nI don't have _______ cash.",
-        "options": ["some", "any", "a"],
+        "options": [
+          "some",
+          "any",
+          "a"
+        ],
         "answer": 1,
         "explanation": "부정문에서는 any를 써서 '조금도 없다'는 의미를 나타냅니다."
       },
       {
         "question": "8. (추천 요청) 추천해 주실 만한 게 있나요?\nDo you have _______ recommendations?",
-        "options": ["some", "any", "a"],
+        "options": [
+          "some",
+          "any",
+          "a"
+        ],
         "answer": 1,
         "explanation": "일반적인 의문문에서는 any recommendations가 자연스럽습니다."
       },
       {
         "question": "9. (일상) 저는 11시쯤 잠자리에 듭니다.\nI go to _______ around 11.",
-        "options": ["bed", "a bed", "the bed"],
+        "options": [
+          "bed",
+          "a bed",
+          "the bed"
+        ],
         "answer": 0,
         "explanation": "잠을 자는 기능으로 말할 때는 go to bed처럼 관사를 쓰지 않습니다."
       },
       {
         "question": "10. (호텔 문제) 방 키가 작동하지 않습니다.\n_______ room key doesn't work.",
-        "options": ["A", "The", "Some"],
+        "options": [
+          "A",
+          "The",
+          "Some"
+        ],
         "answer": 1,
         "explanation": "내가 받은 특정 방 키를 말하므로 the room key가 자연스럽습니다."
       }
-    ]
+    ],
+    "level": "basic"
   }
 ]

@@ -6,64 +6,105 @@
     "quiz": [
       {
         "question": "1. (긴 비행 후) 비행 후 피곤합니다.\nI'm _______ after the flight.",
-        "options": ["tiring", "tired", "tire"],
+        "options": [
+          "tiring",
+          "tired",
+          "tire"
+        ],
         "answer": 1,
         "explanation": "사람이 피곤함을 느낄 때는 -ed 형태 tired를 씁니다."
       },
       {
         "question": "2. (투어 설명을 듣고) 그 투어는 흥미롭게 들립니다.\nThe tour sounds _______.",
-        "options": ["interesting", "interested", "interest"],
+        "options": [
+          "interesting",
+          "interested",
+          "interest"
+        ],
         "answer": 0,
         "explanation": "투어가 흥미를 유발하는 것이므로 -ing 형태 interesting을 씁니다."
       },
       {
         "question": "3. (칭찬) 영어를 잘하시네요.\nYou speak English _______.",
-        "options": ["good", "well", "nice"],
+        "options": [
+          "good",
+          "well",
+          "nice"
+        ],
         "answer": 1,
         "explanation": "speak라는 동작을 꾸미므로 부사 well이 필요합니다."
       },
       {
         "question": "4. (쇼핑) 더 싼 거 있나요?\nDo you have a _______ one?",
-        "options": ["cheap", "cheaper", "more cheap"],
+        "options": [
+          "cheap",
+          "cheaper",
+          "more cheap"
+        ],
         "answer": 1,
         "explanation": "cheap의 비교급은 cheaper입니다."
       },
       {
         "question": "5. (호텔 비교) 이 호텔이 훨씬 더 비싸네요.\nThis hotel is _______ more expensive.",
-        "options": ["very", "much", "many"],
+        "options": [
+          "very",
+          "much",
+          "many"
+        ],
         "answer": 1,
         "explanation": "비교급을 강조할 때는 much/a lot/far를 씁니다."
       },
       {
         "question": "6. (식당 추천) 가장 인기 있는 메뉴가 뭔가요?\nWhat is _______ popular dish here?",
-        "options": ["the most", "more", "most"],
+        "options": [
+          "the most",
+          "more",
+          "most"
+        ],
         "answer": 0,
         "explanation": "최상급은 the most popular처럼 the가 필요합니다."
       },
       {
         "question": "7. (방 불만) 이 방은 너무 시끄럽습니다.\nThis room is _______ noisy.",
-        "options": ["enough", "too", "many"],
+        "options": [
+          "enough",
+          "too",
+          "many"
+        ],
         "answer": 1,
         "explanation": "지나쳐서 문제라는 뜻은 too를 씁니다."
       },
       {
         "question": "8. (가방 크기) 이 가방이 충분히 큰가요?\nIs this bag _______?",
-        "options": ["enough big", "big enough", "too big"],
+        "options": [
+          "enough big",
+          "big enough",
+          "too big"
+        ],
         "answer": 1,
         "explanation": "형용사와 함께 쓸 때 enough는 형용사 뒤에 옵니다."
       },
       {
         "question": "9. (도시 감탄) 정말 아름다운 도시네요.\nIt's _______ beautiful city.",
-        "options": ["so", "such a", "very a"],
+        "options": [
+          "so",
+          "such a",
+          "very a"
+        ],
         "answer": 1,
         "explanation": "명사 city가 있으므로 such a beautiful city가 맞습니다."
       },
       {
         "question": "10. (교통) 시내로 가는 가장 빠른 방법이 뭔가요?\nWhat's _______ way to get downtown?",
-        "options": ["the fastest", "faster", "the most fast"],
+        "options": [
+          "the fastest",
+          "faster",
+          "the most fast"
+        ],
         "answer": 0,
         "explanation": "fast의 최상급은 the fastest입니다."
       }
-    ]
+    ],
+    "level": "basic"
   }
 ]
